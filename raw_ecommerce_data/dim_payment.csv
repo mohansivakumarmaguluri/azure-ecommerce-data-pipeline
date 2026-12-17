@@ -1,0 +1,6 @@
+payment_id,payment_method
+1,UPI
+2,Credit Card
+3,Debit Card
+4,Net Banking
+5,Cash on Delivery
