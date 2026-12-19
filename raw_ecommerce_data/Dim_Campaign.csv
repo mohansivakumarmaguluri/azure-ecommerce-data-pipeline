@@ -1,0 +1,63 @@
+campaign_key,campaign_id,campaign_name,channel,start_date,end_date,campaign_objective,budget
+0,NO_CAMPAIGN,Organic / Unattributed,Organic,2021-01-01,2025-12-31,Organic,0.0
+1,CAMP001,Email Campaign 1,Email,2023-09-11,2023-11-19,Seasonal,61934.24
+2,CAMP002,Email Campaign 2,Email,2025-09-04,2025-10-30,Retargeting,220130.24
+3,CAMP003,Paid Search Campaign 3,Paid Search,2021-07-14,2021-08-12,Acquisition,209906.37
+4,CAMP004,Paid Search Campaign 4,Paid Search,2023-08-24,2023-09-30,Seasonal,184525.44
+5,CAMP005,Paid Search Campaign 5,Paid Search,2021-09-10,2021-10-09,Acquisition,465988.45
+6,CAMP006,Email Campaign 6,Email,2024-04-12,2024-06-15,Seasonal,356892.39
+7,CAMP007,Influencer Campaign 7,Influencer,2022-11-17,2023-01-24,Retargeting,177087.16
+8,CAMP008,Influencer Campaign 8,Influencer,2022-05-21,2022-07-08,Acquisition,28449.64
+9,CAMP009,Paid Search Campaign 9,Paid Search,2022-08-04,2022-10-09,Awareness,450415.28
+10,CAMP010,Social Media Campaign 10,Social Media,2022-03-13,2022-03-27,Seasonal,267919.06
+11,CAMP011,Social Media Campaign 11,Social Media,2022-04-07,2022-06-03,Acquisition,170789.55
+12,CAMP012,Social Media Campaign 12,Social Media,2023-06-03,2023-08-20,Seasonal,341020.18
+13,CAMP013,Email Campaign 13,Email,2024-05-05,2024-07-28,Retargeting,23588.26
+14,CAMP014,Display Ads Campaign 14,Display Ads,2024-08-23,2024-11-08,Retargeting,412176.56
+15,CAMP015,Paid Search Campaign 15,Paid Search,2022-02-09,2022-03-09,Retargeting,137662.11
+16,CAMP016,Display Ads Campaign 16,Display Ads,2021-02-23,2021-03-21,Awareness,385827.26
+17,CAMP017,Display Ads Campaign 17,Display Ads,2023-12-01,2024-02-08,Acquisition,397680.51
+18,CAMP018,Social Media Campaign 18,Social Media,2025-07-28,2025-09-04,Retargeting,225650.49
+19,CAMP019,Email Campaign 19,Email,2024-09-17,2024-10-20,Awareness,190843.28
+20,CAMP020,Affiliate Campaign 20,Affiliate,2024-05-04,2024-07-25,Acquisition,414222.09
+21,CAMP021,Social Media Campaign 21,Social Media,2025-07-17,2025-09-09,Awareness,288426.66
+22,CAMP022,Social Media Campaign 22,Social Media,2022-08-14,2022-11-09,Awareness,268398.32
+23,CAMP023,Social Media Campaign 23,Social Media,2025-05-25,2025-07-20,Acquisition,200168.25
+24,CAMP024,Influencer Campaign 24,Influencer,2024-05-24,2024-08-10,Seasonal,279414.26
+25,CAMP025,Influencer Campaign 25,Influencer,2021-02-09,2021-03-25,Seasonal,342404.99
+26,CAMP026,Paid Search Campaign 26,Paid Search,2023-04-23,2023-06-22,Acquisition,467712.7
+27,CAMP027,Paid Search Campaign 27,Paid Search,2022-06-02,2022-08-03,Acquisition,472683.91
+28,CAMP028,Affiliate Campaign 28,Affiliate,2022-02-27,2022-04-10,Retargeting,45345.75
+29,CAMP029,Email Campaign 29,Email,2021-02-04,2021-02-28,Awareness,36724.96
+30,CAMP030,Email Campaign 30,Email,2023-07-16,2023-08-16,Awareness,350817.23
+31,CAMP031,Affiliate Campaign 31,Affiliate,2025-01-01,2025-01-28,Retargeting,462034.71
+32,CAMP032,Affiliate Campaign 32,Affiliate,2023-09-24,2023-11-18,Seasonal,26571.85
+33,CAMP033,Influencer Campaign 33,Influencer,2025-03-01,2025-04-19,Retargeting,91268.39
+34,CAMP034,Paid Search Campaign 34,Paid Search,2025-05-28,2025-08-19,Seasonal,163316.63
+35,CAMP035,Display Ads Campaign 35,Display Ads,2022-10-12,2022-11-04,Acquisition,443803.61
+36,CAMP036,Social Media Campaign 36,Social Media,2025-10-12,2025-11-26,Acquisition,125392.42
+37,CAMP037,Paid Search Campaign 37,Paid Search,2021-01-20,2021-02-19,Retargeting,457453.37
+38,CAMP038,Display Ads Campaign 38,Display Ads,2021-12-22,2022-03-22,Awareness,186815.84
+39,CAMP039,Email Campaign 39,Email,2021-07-29,2021-10-07,Seasonal,175855.33
+40,CAMP040,Affiliate Campaign 40,Affiliate,2023-01-20,2023-03-26,Awareness,206272.51
+41,CAMP041,Influencer Campaign 41,Influencer,2023-06-24,2023-07-31,Seasonal,340155.27
+42,CAMP042,Affiliate Campaign 42,Affiliate,2024-11-26,2025-02-04,Seasonal,75365.86
+43,CAMP043,Affiliate Campaign 43,Affiliate,2023-06-01,2023-08-20,Awareness,492677.3
+44,CAMP044,Email Campaign 44,Email,2022-01-20,2022-04-19,Retargeting,332882.51
+45,CAMP045,Display Ads Campaign 45,Display Ads,2023-06-17,2023-08-21,Retargeting,78497.36
+46,CAMP046,Social Media Campaign 46,Social Media,2025-05-26,2025-07-14,Acquisition,32506.99
+47,CAMP047,Social Media Campaign 47,Social Media,2024-10-21,2025-01-02,Acquisition,130683.65
+48,CAMP048,,Affiliate,2022-04-21,2022-05-20,Acquisition,456439.36
+49,CAMP049,Email Campaign 49,Email,2021-06-02,2021-08-30,Retargeting,341268.81
+50,CAMP050,Display Ads Campaign 50,Display Ads,2023-08-08,2023-11-02,Retargeting,85472.9
+51,CAMP051,Social Media Campaign 51,Social Media,2023-03-24,2023-04-25,Awareness,152715.27
+52,CAMP052,Social Media Campaign 52,Social Media,2024-04-15,2024-05-23,Acquisition,480980.82
+53,CAMP053,Email Campaign 53,Email,2023-07-18,2023-09-27,Acquisition,163186.05
+54,CAMP054,Influencer Campaign 54,Influencer,2025-10-26,2025-12-18,Seasonal,57336.41
+55,CAMP055,Social Media Campaign 55,,2021-08-19,2021-09-13,Awareness,403865.76
+56,CAMP056,Paid Search Campaign 56,Paid Search,2023-04-28,2023-06-27,Seasonal,100019.09
+57,CAMP057,Influencer Campaign 57,Influencer,2021-02-04,2021-03-01,Acquisition,223229.18
+58,CAMP058,Affiliate Campaign 58,Affiliate,2022-01-26,2022-03-15,Retargeting,26628.14
+59,CAMP059,Paid Search Campaign 59,Paid Search,2024-01-26,2024-04-20,Retargeting,268089.98
+60,CAMP060,Display Ads Campaign 60,Display Ads,2024-01-12,2024-02-20,Retargeting,329543.76
+58,CAMP058,Affiliate Campaign 58,Affiliate,2022-01-26,2022-03-15,Retargeting,26628.14

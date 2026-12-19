@@ -1,0 +1,8 @@
+payment_key,payment_method,payment_type,payment_provider
+1,UPI,Digital,UPI Network
+2,Credit Card,Card,Card Network
+3,Debit Card,Card,
+4,Net Banking,Digital,Bank
+5,Cash on Delivery,Cash,COD
+6,Wallet,Digital,Wallet Provider
+3,Debit Card,Card,

@@ -1,0 +1,17 @@
+location_key,location_id,city,state,region,country
+1,LOC001,  HYDERABAD  ,Telangana,South,India
+2,LOC002,,Karnataka,South,India
+3,LOC003,Chennai,Tamil Nadu,South,India
+4,LOC004,Mumbai,Maharashtra,West,India
+5,LOC005,Delhi,Delhi,North,India
+6,LOC006,Pune,Maharashtra,West,India
+7,LOC007,Kolkata,West Bengal,,India
+8,LOC008,Guntur,Andhra Pradesh,South,India
+9,LOC009,Vijayawada,Andhra Pradesh,South,India
+10,LOC010,Visakhapatnam,Andhra Pradesh,South,India
+11,LOC011,Jaipur,Rajasthan,North,India
+12,LOC012,Ahmedabad,Gujarat,West,India
+13,LOC013,Kochi,Kerala,South,India
+14,LOC014,Coimbatore,Tamil Nadu,South,India
+15,LOC015,Lucknow,Uttar Pradesh,North,India
+5,LOC005,Delhi,Delhi,North,India

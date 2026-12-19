@@ -1,0 +1,1005 @@
+product_key,product_id,product_name,category,subcategory,brand,unit_cost,list_price,product_status
+1,PROD0001,UrbanLeaf Sportswear 1,Sports,Sportswear,ReadMore,168.61,222.11,Discontinued
+2,PROD0002,ReadMore Education 2,Books,Education,HomeCraft,16437.97,30440.8,Active
+3,PROD0003,DailyGlow Makeup 3,Beauty,Makeup,PeakPro,5784.95,12333.66,Active
+4,PROD0004,PeakPro Children 4,Books,Children,ReadMore,10777.14,18437.76,Active
+5,PROD0005,PeakPro Watches 5,Fashion,Watches,PeakPro,3272.63,4571.59,Active
+6,PROD0006,Aster Equipment 6,Sports,Equipment,ReadMore,16469.38,30103.66,Active
+7,PROD0007,DailyGlow Laptops 7,Electronics,Laptops,Aster,5490.73,6849.65,Discontinued
+8,PROD0008,ReadMore Footwear 8,Fashion,Footwear,NovaTech,5654.77,10512.42,Active
+9,PROD0009,UrbanLeaf Makeup 9,Beauty,Makeup,ReadMore,3010.69,5619.32,Active
+10,PROD0010,NovaTech Cookware 10,Home & Kitchen,Cookware,Aster,11833.17,18633.66,Active
+11,PROD0011,NovaTech Watches 11,Fashion,Watches,ReadMore,9164.91,17144.01,Discontinued
+12,PROD0012,UrbanLeaf Skincare 12,Beauty,Skincare,BlueOrbit,5508.94,7831.41,Discontinued
+13,PROD0013,Zenith Sportswear 13,Sports,Sportswear,PeakPro,14075.58,26710.17,Active
+14,PROD0014,UrbanLeaf Bags 14,Fashion,Bags,Aster,9608.27,14918.24,Active
+15,PROD0015,BlueOrbit Kitchen Appliances 15,Home & Kitchen,Kitchen Appliances,ReadMore,4700.43,7946.74,Discontinued
+16,PROD0016,ReadMore Accessories 16,Electronics,Accessories,ReadMore,5128.31,6552.08,Active
+17,PROD0017,,Electronics,Home Appliances,Vivid,12380.07,17517.1,Active
+18,PROD0018,NovaTech Sportswear 18,Sports,Sportswear,ReadMore,3282.81,5005.4,Active
+19,PROD0019,NovaTech Cookware 19,Home & Kitchen,Cookware,Zenith,10756.36,16404.6,Discontinued
+20,PROD0020,Aster Women Clothing 20,Fashion,Women Clothing,ReadMore,1586.12,1981.54,Discontinued
+21,PROD0021,HomeCraft Decor 21,Home & Kitchen,Decor,Zenith,17495.6,32776.98,Discontinued
+22,PROD0022,BlueOrbit Mobile Phones 22,Electronics,Mobile Phones,UrbanLeaf,5932.47,7060.84,Discontinued
+23,PROD0023,Vivid Fitness 23,Sports,Fitness,DailyGlow,6132.89,11153.14,Discontinued
+24,PROD0024,UrbanLeaf Laptops 24,Electronics,Laptops,DailyGlow,17110.43,24291.69,Active
+25,PROD0025,Zenith Watches 25,Fashion,Watches,Zenith,4756.69,6984.54,Active
+26,PROD0026,DailyGlow Fiction 26,Books,Fiction,Vivid,6786.32,11174.11,Active
+27,PROD0027,Aster Kitchen Appliances 27,Home & Kitchen,Kitchen Appliances,Vivid,12112.2,21618.5,Active
+28,PROD0028,Aster Accessories 28,Electronics,Accessories,Vivid,3791.88,7474.38,Active
+29,PROD0029,PeakPro Haircare 29,Beauty,Haircare,HomeCraft,1820.89,2523.87,Active
+30,PROD0030,ReadMore Sportswear 30,Sports,Sportswear,BlueOrbit,13128.7,23497.51,Discontinued
+31,PROD0031,Zenith Technology 31,Books,Technology,NovaTech,9782.93,16135.8,Active
+32,PROD0032,ReadMore Decor 32,Home & Kitchen,Decor,ReadMore,6286.88,10163.38,Active
+33,PROD0033,NovaTech Outdoor 33,Sports,Outdoor,BlueOrbit,12139.91,17220.19,Active
+34,PROD0034,HomeCraft Children 34,Books,Children,Zenith,10138.96,15335.83,Active
+35,PROD0035,ReadMore Decor 35,,Decor,NovaTech,13535.37,21982.44,Active
+36,PROD0036,DailyGlow Outdoor 36,Sports,Outdoor,NovaTech,11266.83,19639.63,Active
+37,PROD0037,Zenith Equipment 37,Sports,Equipment,Aster,17815.07,27507.33,Discontinued
+38,PROD0038,UrbanLeaf Fitness 38,Sports,Fitness,BlueOrbit,1817.88,2507.26,Active
+39,PROD0039,DailyGlow Women Clothing 39,Fashion,Women Clothing,Zenith,13822.39,30182.6,Discontinued
+40,PROD0040,PeakPro Furniture 40,Home & Kitchen,Furniture,PeakPro,7573.79,13475.37,Active
+41,PROD0041,HomeCraft Technology 41,Books,Technology,DailyGlow,9081.3,15521.16,Discontinued
+42,PROD0042,Aster Haircare 42,Beauty,Haircare,DailyGlow,14884.4,24141.44,Active
+43,PROD0043,Aster Home Appliances 43,Electronics,Home Appliances,UrbanLeaf,14951.2,29171.01,Discontinued
+44,PROD0044,NovaTech Equipment 44,Sports,Equipment,BlueOrbit,17538.51,27725.03,Active
+45,PROD0045,BlueOrbit Watches 45,Fashion,Watches,BlueOrbit,11188.97,24602.93,Discontinued
+46,PROD0046,ReadMore Audio 46,Electronics,Audio,UrbanLeaf,11007.84,14582.99,Active
+47,PROD0047,Zenith Home Appliances 47,Electronics,Home Appliances,Zenith,15912.54,29228.5,Active
+48,PROD0048,Aster Bags 48,Fashion,Bags,ReadMore,6693.63,13844.99,Active
+49,PROD0049,HomeCraft Furniture 49,Home & Kitchen,Furniture,BlueOrbit,5330.24,11135.77,Discontinued
+50,PROD0050,HomeCraft Makeup 50,Beauty,Makeup,Aster,12331.39,19925.5,Discontinued
+51,PROD0051,Aster Fitness 51,Sports,Fitness,HomeCraft,14482.07,29395.26,Discontinued
+52,PROD0052,DailyGlow Fiction 52,Books,Fiction,Zenith,203.35,240.75,Discontinued
+53,PROD0053,Zenith Skincare 53,Beauty,Skincare,UrbanLeaf,14112.13,30418.04,Active
+54,PROD0054,DailyGlow Personal Care 54,Beauty,Personal Care,NovaTech,14913.35,18086.55,Active
+55,PROD0055,Aster Personal Care 55,Beauty,Personal Care,Vivid,7760.31,9935.21,Active
+56,PROD0056,Aster Education 56,Books,Education,HomeCraft,6647.04,12226.33,Discontinued
+57,PROD0057,UrbanLeaf Footwear 57,Fashion,Footwear,ReadMore,1820.49,3320.82,Discontinued
+58,PROD0058,PeakPro Footwear 58,Fashion,Footwear,ReadMore,6216.58,11647.72,Active
+59,PROD0059,Aster Sportswear 59,Sports,Sportswear,Zenith,10732.15,20921.13,Active
+60,PROD0060,Vivid Laptops 60,Electronics,Laptops,Vivid,15852.66,27610.84,Active
+61,PROD0061,Vivid Sportswear 61,Sports,Sportswear,Aster,8597.1,13857.28,Active
+62,PROD0062,HomeCraft Watches 62,Fashion,Watches,NovaTech,5318.61,8262.13,Active
+63,PROD0063,PeakPro Sportswear 63,Sports,Sportswear,Zenith,2738.67,3184.17,Discontinued
+64,PROD0064,BlueOrbit Makeup 64,Beauty,Makeup,Zenith,17505.47,31965.76,Active
+65,PROD0065,Aster Sportswear 65,Sports,Sportswear,Zenith,6853.38,14545.52,Discontinued
+66,PROD0066,UrbanLeaf Bags 66,Fashion,Bags,PeakPro,16156.63,18821.57,Active
+67,PROD0067,UrbanLeaf Furniture 67,Home & Kitchen,Furniture,HomeCraft,4099.64,5912.63,Active
+68,PROD0068,NovaTech Personal Care 68,Beauty,Personal Care,Zenith,10283.79,18722.34,Active
+69,PROD0069,UrbanLeaf Education 69,Books,Education,PeakPro,6595.0,7811.66,Active
+70,PROD0070,Zenith Kitchen Appliances 70,Home & Kitchen,Kitchen Appliances,UrbanLeaf,17312.88,35299.85,Active
+71,PROD0071,Aster Makeup 71,Beauty,Makeup,HomeCraft,4464.89,8872.33,Active
+72,PROD0072,Vivid Children 72,Books,Children,Zenith,3259.56,7100.45,Active
+73,PROD0073,Aster Laptops 73,Electronics,Laptops,Zenith,13221.4,27941.32,Active
+74,PROD0074,BlueOrbit Laptops 74,Electronics,Laptops,ReadMore,4158.35,7339.33,Discontinued
+75,PROD0075,UrbanLeaf Home Appliances 75,Electronics,Home Appliances,HomeCraft,15879.0,19112.55,Discontinued
+76,PROD0076,Zenith Accessories 76,Electronics,Accessories,BlueOrbit,1574.28,2136.72,Active
+77,PROD0077,DailyGlow Equipment 77,Sports,Equipment,UrbanLeaf,5455.3,6328.6,Discontinued
+78,PROD0078,ReadMore Education 78,Books,Education,NovaTech,10633.76,19318.13,Active
+79,PROD0079,Zenith Haircare 79,Beauty,Haircare,ReadMore,8907.48,11894.68,Active
+80,PROD0080,PeakPro Technology 80,Books,Technology,Vivid,4814.46,8226.95,Active
+81,PROD0081,Aster Children 81,Books,Children,ReadMore,2077.54,4039.66,Active
+82,PROD0082,UrbanLeaf Kitchen Appliances 82,Home & Kitchen,Kitchen Appliances,DailyGlow,8511.47,11246.1,Active
+83,PROD0083,Aster Accessories 83,Electronics,Accessories,HomeCraft,6216.38,11632.75,Active
+84,PROD0084,Zenith Women Clothing 84,Fashion,Women Clothing,ReadMore,5585.03,8213.64,Active
+85,PROD0085,Aster Technology 85,Books,Technology,PeakPro,16701.72,22894.83,Active
+86,PROD0086,BlueOrbit Bags 86,Fashion,Bags,Aster,14161.74,28960.41,Active
+87,PROD0087,Vivid Equipment 87,Sports,Equipment,HomeCraft,11790.55,23323.9,Active
+88,PROD0088,PeakPro Haircare 88,Beauty,Haircare,PeakPro,6724.58,9895.52,Discontinued
+89,PROD0089,NovaTech Storage 89,Home & Kitchen,Storage,DailyGlow,10174.09,19847.92,Active
+90,PROD0090,ReadMore Haircare 90,Beauty,Haircare,Vivid,11652.61,15112.58,Active
+91,PROD0091,Vivid Education 91,Books,Education,PeakPro,3818.27,7264.28,Active
+92,PROD0092,Zenith Storage 92,Home & Kitchen,Storage,HomeCraft,14253.29,21265.47,Active
+93,PROD0093,HomeCraft Equipment 93,Sports,Equipment,Aster,15426.75,19471.28,Active
+94,PROD0094,NovaTech Children 94,Books,Children,DailyGlow,16951.58,30048.16,Discontinued
+95,PROD0095,NovaTech Footwear 95,Fashion,Footwear,UrbanLeaf,17765.77,31364.05,Active
+96,PROD0096,Vivid Technology 96,Books,Technology,UrbanLeaf,5026.75,7730.75,Discontinued
+97,PROD0097,DailyGlow Men Clothing 97,Fashion,Men Clothing,Aster,5895.86,11579.5,Active
+98,PROD0098,ReadMore Sportswear 98,Sports,Sportswear,HomeCraft,10367.66,18038.98,Active
+99,PROD0099,NovaTech Sportswear 99,Sports,Sportswear,Aster,10055.61,20193.43,Active
+100,PROD0100,ReadMore Technology 100,Books,Technology,HomeCraft,17233.03,26354.32,Active
+101,PROD0101,HomeCraft Storage 101,Home & Kitchen,Storage,Vivid,4160.07,6366.21,Active
+102,PROD0102,DailyGlow Fitness 102,Sports,Fitness,DailyGlow,2593.64,4731.71,Discontinued
+103,PROD0103,PeakPro Home Appliances 103,Electronics,Home Appliances,NovaTech,1160.33,2540.11,Discontinued
+104,PROD0104,Zenith Home Appliances 104,Electronics,Home Appliances,ReadMore,15725.61,23485.0,Active
+105,PROD0105,BlueOrbit Sportswear 105,Sports,Sportswear,UrbanLeaf,11447.98,21993.35,Active
+106,PROD0106,UrbanLeaf Outdoor 106,Sports,Outdoor,BlueOrbit,14390.75,29337.19,Discontinued
+107,PROD0107,DailyGlow Outdoor 107,Sports,Outdoor,Vivid,13554.18,26504.81,Discontinued
+108,PROD0108,BlueOrbit Makeup 108,Beauty,Makeup,PeakPro,11735.95,14396.22,Discontinued
+109,PROD0109,Vivid Equipment 109,Sports,Equipment,NovaTech,16017.99,25172.9,Discontinued
+110,PROD0110,Vivid Mobile Phones 110,Electronics,Mobile Phones,HomeCraft,4116.12,6579.65,Active
+111,PROD0111,BlueOrbit Equipment 111,Sports,Equipment,PeakPro,11792.74,16042.23,Active
+112,PROD0112,NovaTech Women Clothing 112,Fashion,Women Clothing,Zenith,3774.1,5059.81,Active
+113,PROD0113,PeakPro Watches 113,Fashion,Watches,HomeCraft,6325.47,7734.34,Active
+114,PROD0114,HomeCraft Footwear 114,Fashion,Footwear,HomeCraft,3006.14,6585.11,Active
+115,PROD0115,UrbanLeaf Laptops 115,Electronics,Laptops,DailyGlow,15807.27,33852.94,Active
+116,PROD0116,DailyGlow Makeup 116,Beauty,Makeup,HomeCraft,6897.06,11167.4,Active
+117,PROD0117,BlueOrbit Skincare 117,Beauty,Skincare,Zenith,1743.9,2326.1,Active
+118,PROD0118,BlueOrbit Women Clothing 118,Fashion,Women Clothing,PeakPro,2236.82,3721.09,Active
+119,PROD0119,Zenith Makeup 119,Beauty,Makeup,PeakPro,3849.07,4793.36,Discontinued
+120,PROD0120,NovaTech Kitchen Appliances 120,Home & Kitchen,Kitchen Appliances,DailyGlow,2086.9,3401.23,Discontinued
+121,PROD0121,UrbanLeaf Skincare 121,Beauty,Skincare,DailyGlow,6435.89,13792.23,Active
+122,PROD0122,ReadMore Men Clothing 122,Fashion,Men Clothing,NovaTech,11735.75,23479.46,Active
+123,PROD0123,Aster Technology 123,Books,Technology,BlueOrbit,893.02,1821.57,Active
+124,PROD0124,NovaTech Watches 124,Fashion,Watches,NovaTech,2871.19,5397.33,Active
+125,PROD0125,Aster Technology 125,Books,Technology,DailyGlow,6740.94,10688.57,Active
+126,PROD0126,Aster Watches 126,Fashion,Watches,PeakPro,17378.18,33523.64,Active
+127,PROD0127,PeakPro Men Clothing 127,Fashion,Men Clothing,Vivid,8996.19,13236.71,Active
+128,PROD0128,NovaTech Mobile Phones 128,Electronics,Mobile Phones,Aster,6021.95,12545.3,Discontinued
+129,PROD0129,Zenith Home Appliances 129,Electronics,Home Appliances,Aster,6836.5,12158.26,Active
+130,PROD0130,DailyGlow Mobile Phones 130,Electronics,Mobile Phones,UrbanLeaf,6328.1,8757.04,Active
+131,PROD0131,Zenith Personal Care 131,Beauty,Personal Care,ReadMore,17701.97,36270.41,Active
+132,PROD0132,Vivid Fitness 132,Sports,Fitness,Aster,5660.84,9300.54,Active
+133,PROD0133,UrbanLeaf Technology 133,Books,Technology,ReadMore,17227.74,31903.25,Discontinued
+134,PROD0134,Aster Education 134,Books,Education,HomeCraft,2334.93,3947.13,Active
+135,PROD0135,BlueOrbit Fiction 135,Books,Fiction,UrbanLeaf,12933.44,18707.12,Active
+136,PROD0136,PeakPro Footwear 136,Fashion,Footwear,ReadMore,3388.51,6242.78,Active
+137,PROD0137,BlueOrbit Footwear 137,Fashion,Footwear,NovaTech,7642.62,14094.99,Discontinued
+138,PROD0138,NovaTech Fiction 138,Books,Fiction,Aster,14311.97,31178.73,Active
+139,PROD0139,ReadMore Women Clothing 139,Fashion,Women Clothing,ReadMore,7190.0,8356.92,Active
+140,PROD0140,ReadMore Watches 140,Fashion,Watches,BlueOrbit,7349.37,16112.27,Active
+141,PROD0141,Zenith Equipment 141,Sports,Equipment,PeakPro,2191.32,3162.67,Active
+142,PROD0142,Zenith Footwear 142,,Footwear,ReadMore,6190.42,12786.74,Active
+143,PROD0143,PeakPro Technology 143,Books,Technology,DailyGlow,13757.79,19618.7,Active
+144,PROD0144,UrbanLeaf Outdoor 144,Sports,Outdoor,UrbanLeaf,1774.94,3858.44,Active
+145,PROD0145,UrbanLeaf Footwear 145,Fashion,Footwear,Zenith,5581.98,8975.67,Active
+146,PROD0146,NovaTech Makeup 146,Beauty,Makeup,HomeCraft,2619.41,4884.16,Active
+147,PROD0147,NovaTech Outdoor 147,Sports,Outdoor,Zenith,10166.86,17355.74,Active
+148,PROD0148,Aster Outdoor 148,Sports,Outdoor,PeakPro,12511.01,27487.11,Active
+149,PROD0149,HomeCraft Laptops 149,Electronics,Laptops,Aster,11457.54,23509.59,Discontinued
+150,PROD0150,DailyGlow Footwear 150,Fashion,Footwear,Vivid,956.51,2073.33,Discontinued
+151,PROD0151,Aster Equipment 151,Sports,Equipment,Vivid,16095.9,26419.88,Active
+152,PROD0152,HomeCraft Audio 152,Electronics,Audio,BlueOrbit,12773.47,23650.41,Active
+153,PROD0153,Aster Accessories 153,Electronics,Accessories,HomeCraft,2594.23,4293.4,Discontinued
+154,PROD0154,PeakPro Bags 154,Fashion,Bags,UrbanLeaf,7086.71,9588.6,Active
+155,PROD0155,BlueOrbit Furniture 155,Home & Kitchen,Furniture,Aster,16076.08,20571.68,Active
+156,PROD0156,NovaTech Makeup 156,Beauty,Makeup,UrbanLeaf,12126.51,23629.89,Active
+157,PROD0157,HomeCraft Fitness 157,Sports,Fitness,ReadMore,13908.11,24733.75,Active
+158,PROD0158,UrbanLeaf Home Appliances 158,Electronics,Home Appliances,PeakPro,13392.98,21791.53,Active
+159,PROD0159,ReadMore Accessories 159,Electronics,Accessories,DailyGlow,15096.56,21410.32,Active
+160,PROD0160,UrbanLeaf Children 160,Books,Children,UrbanLeaf,13671.59,18946.98,Active
+161,PROD0161,DailyGlow Bags 161,Fashion,Bags,NovaTech,15073.83,32580.68,Active
+162,PROD0162,PeakPro Decor 162,Home & Kitchen,Decor,DailyGlow,16292.79,29690.0,Active
+163,PROD0163,ReadMore Cookware 163,Home & Kitchen,Cookware,HomeCraft,311.64,591.73,Discontinued
+164,PROD0164,ReadMore Watches 164,Fashion,Watches,Zenith,7853.11,11222.42,Discontinued
+165,PROD0165,UrbanLeaf Equipment 165,Sports,Equipment,BlueOrbit,834.45,1054.07,Active
+166,PROD0166,BlueOrbit Laptops 166,Electronics,Laptops,DailyGlow,6543.76,12146.79,Discontinued
+167,PROD0167,ReadMore Fiction 167,Books,Fiction,BlueOrbit,6303.7,12465.84,Active
+168,PROD0168,BlueOrbit Personal Care 168,Beauty,Personal Care,Aster,12069.71,14205.11,Active
+169,PROD0169,NovaTech Technology 169,Books,Technology,ReadMore,1850.57,3917.11,Active
+170,PROD0170,Vivid Decor 170,Home & Kitchen,Decor,ReadMore,6394.62,13837.11,Active
+171,PROD0171,Aster Storage 171,Home & Kitchen,Storage,HomeCraft,12607.95,22902.94,Active
+172,PROD0172,Aster Children 172,Books,Children,ReadMore,13579.48,26751.8,Active
+173,PROD0173,HomeCraft Decor 173,Home & Kitchen,Decor,PeakPro,11125.94,21438.04,Active
+174,PROD0174,ReadMore Mobile Phones 174,Electronics,Mobile Phones,Aster,11538.98,17061.2,Discontinued
+175,PROD0175,PeakPro Footwear 175,Fashion,Footwear,ReadMore,15419.09,25591.26,Active
+176,PROD0176,BlueOrbit Women Clothing 176,Fashion,Women Clothing,Vivid,5863.86,7429.83,Active
+177,PROD0177,HomeCraft Outdoor 177,Sports,Outdoor,UrbanLeaf,7211.64,13560.9,Active
+178,PROD0178,PeakPro Children 178,Books,Children,Zenith,15351.58,20003.93,Active
+179,PROD0179,Vivid Makeup 179,Beauty,Makeup,BlueOrbit,16588.95,20882.29,Active
+180,PROD0180,Zenith Furniture 180,Home & Kitchen,Furniture,Aster,8010.25,9554.72,Active
+181,PROD0181,HomeCraft Accessories 181,Electronics,Accessories,HomeCraft,4102.48,7711.98,Active
+182,PROD0182,NovaTech Makeup 182,Beauty,Makeup,BlueOrbit,2685.15,3924.7,Discontinued
+183,PROD0183,HomeCraft Personal Care 183,Beauty,Personal Care,DailyGlow,10049.3,22091.29,Active
+184,PROD0184,DailyGlow Equipment 184,Sports,Equipment,Vivid,11320.41,23580.8,Active
+185,PROD0185,HomeCraft Storage 185,Home & Kitchen,Storage,PeakPro,6714.49,14067.23,Active
+186,PROD0186,HomeCraft Laptops 186,Electronics,Laptops,Zenith,5844.19,11798.37,Active
+187,PROD0187,UrbanLeaf Home Appliances 187,Electronics,Home Appliances,BlueOrbit,12773.7,21870.21,Active
+188,PROD0188,Zenith Technology 188,Books,Technology,HomeCraft,12938.76,23641.89,Discontinued
+189,PROD0189,ReadMore Kitchen Appliances 189,Home & Kitchen,Kitchen Appliances,ReadMore,15072.11,24616.54,Discontinued
+190,PROD0190,NovaTech Laptops 190,Electronics,Laptops,PeakPro,476.3,772.03,Discontinued
+191,PROD0191,Vivid Education 191,Books,Education,BlueOrbit,1222.88,1861.39,Active
+192,PROD0192,Aster Fiction 192,Books,Fiction,DailyGlow,12867.93,21429.61,Active
+193,PROD0193,Vivid Children 193,Books,Children,PeakPro,5632.07,10599.93,Active
+194,PROD0194,BlueOrbit Equipment 194,Sports,Equipment,PeakPro,2664.66,4574.14,Active
+195,PROD0195,UrbanLeaf Fitness 195,Sports,Fitness,UrbanLeaf,12841.08,19598.92,Active
+196,PROD0196,HomeCraft Equipment 196,Sports,Equipment,BlueOrbit,13168.42,25272.62,Active
+197,PROD0197,UrbanLeaf Men Clothing 197,Fashion,Men Clothing,PeakPro,11717.37,19564.77,Active
+198,PROD0198,DailyGlow Accessories 198,Electronics,Accessories,DailyGlow,10366.13,22250.71,Discontinued
+199,PROD0199,UrbanLeaf Children 199,Books,Children,Vivid,2562.09,3869.93,Active
+200,PROD0200,Aster Bags 200,Fashion,Bags,Vivid,15832.84,26514.72,Discontinued
+201,PROD0201,UrbanLeaf Women Clothing 201,Fashion,Women Clothing,PeakPro,6373.52,11660.91,Discontinued
+202,PROD0202,NovaTech Home Appliances 202,Electronics,Home Appliances,Zenith,4699.2,9742.69,Active
+203,PROD0203,Zenith Technology 203,Books,Technology,NovaTech,1791.19,2063.12,Active
+204,PROD0204,BlueOrbit Storage 204,Home & Kitchen,Storage,BlueOrbit,5568.25,11081.04,Active
+205,PROD0205,Aster Laptops 205,Electronics,Laptops,Zenith,3457.6,6230.3,Active
+206,PROD0206,BlueOrbit Cookware 206,Home & Kitchen,Cookware,PeakPro,15707.98,33116.28,Active
+207,PROD0207,ReadMore Makeup 207,Beauty,Makeup,NovaTech,9171.33,18389.25,Active
+208,PROD0208,Vivid Fitness 208,Sports,Fitness,UrbanLeaf,14545.11,21486.74,Active
+209,PROD0209,UrbanLeaf Education 209,Books,Education,ReadMore,10654.71,14125.53,Active
+210,PROD0210,ReadMore Outdoor 210,Sports,Outdoor,Zenith,17952.37,37987.2,Discontinued
+211,PROD0211,HomeCraft Skincare 211,Beauty,Skincare,PeakPro,12063.2,14701.87,Active
+212,PROD0212,PeakPro Bags 212,Fashion,Bags,NovaTech,3455.06,5439.99,Discontinued
+213,PROD0213,PeakPro Fiction 213,Books,Fiction,Zenith,15272.11,19021.43,Discontinued
+214,PROD0214,HomeCraft Outdoor 214,Sports,Outdoor,Vivid,5143.5,6646.69,Discontinued
+215,PROD0215,ReadMore Personal Care 215,Beauty,Personal Care,UrbanLeaf,6837.04,11383.59,Active
+216,PROD0216,Vivid Equipment 216,Sports,Equipment,NovaTech,11005.17,16190.72,Active
+217,PROD0217,BlueOrbit Men Clothing 217,Fashion,Men Clothing,Zenith,5583.59,9865.33,Active
+218,PROD0218,NovaTech Technology 218,Books,Technology,Vivid,13327.49,22803.43,Discontinued
+219,PROD0219,DailyGlow Footwear 219,Fashion,Footwear,Zenith,17358.23,20917.66,Active
+220,PROD0220,HomeCraft Sportswear 220,Sports,Sportswear,UrbanLeaf,12285.91,14705.7,Discontinued
+221,PROD0221,HomeCraft Women Clothing 221,Fashion,Women Clothing,ReadMore,12846.4,15757.54,Active
+222,PROD0222,UrbanLeaf Fitness 222,Sports,Fitness,Vivid,890.59,1380.92,Active
+223,PROD0223,HomeCraft Footwear 223,Fashion,Footwear,PeakPro,17720.48,38744.76,Discontinued
+224,PROD0224,Vivid Laptops 224,Electronics,Laptops,DailyGlow,2618.72,3688.42,Active
+225,PROD0225,DailyGlow Footwear 225,Fashion,Footwear,DailyGlow,7412.93,8604.48,Active
+226,PROD0226,DailyGlow Bags 226,Fashion,Bags,NovaTech,4621.38,5365.2,Discontinued
+227,PROD0227,Aster Women Clothing 227,Fashion,Women Clothing,ReadMore,1343.8,1706.76,Active
+228,PROD0228,Vivid Watches 228,Fashion,Watches,DailyGlow,5946.62,12729.8,Active
+229,PROD0229,UrbanLeaf Sportswear 229,Sports,Sportswear,UrbanLeaf,5181.91,9061.16,Discontinued
+230,PROD0230,Aster Men Clothing 230,Fashion,Men Clothing,Zenith,10021.12,16763.99,Active
+231,PROD0231,DailyGlow Personal Care 231,Beauty,Personal Care,Aster,2039.44,2834.98,Active
+232,PROD0232,ReadMore Fiction 232,Books,Fiction,Aster,4412.19,7924.68,Discontinued
+233,PROD0233,HomeCraft Fitness 233,Sports,Fitness,HomeCraft,11958.75,20076.35,Active
+234,PROD0234,Vivid Home Appliances 234,Electronics,Home Appliances,Aster,334.66,438.52,Active
+235,PROD0235,DailyGlow Makeup 235,Beauty,Makeup,Aster,16236.01,19633.39,Active
+236,PROD0236,PeakPro Fitness 236,Sports,Fitness,ReadMore,4116.22,7444.49,Active
+237,PROD0237,Vivid Skincare 237,Beauty,Skincare,Zenith,15194.13,27072.04,Active
+238,PROD0238,UrbanLeaf Watches 238,Fashion,Watches,DailyGlow,17358.04,20995.4,Active
+239,PROD0239,NovaTech Outdoor 239,Sports,Outdoor,Aster,13055.5,19423.18,Active
+240,PROD0240,NovaTech Education 240,Books,Education,DailyGlow,185.76,214.29,Active
+241,PROD0241,ReadMore Men Clothing 241,Fashion,Men Clothing,BlueOrbit,10180.41,12497.68,Discontinued
+242,PROD0242,HomeCraft Kitchen Appliances 242,Home & Kitchen,Kitchen Appliances,ReadMore,7010.87,14763.16,Active
+243,PROD0243,ReadMore Storage 243,Home & Kitchen,Storage,Zenith,8665.99,18142.3,Active
+244,PROD0244,DailyGlow Women Clothing 244,Fashion,Women Clothing,Vivid,5220.59,10010.62,Active
+245,PROD0245,NovaTech Cookware 245,Home & Kitchen,Cookware,ReadMore,7816.72,11450.33,Discontinued
+246,PROD0246,PeakPro Education 246,Books,Education,HomeCraft,17775.81,22775.71,Discontinued
+247,PROD0247,DailyGlow Personal Care 247,Beauty,Personal Care,ReadMore,8333.62,13541.53,Active
+248,PROD0248,Zenith Decor 248,Home & Kitchen,Decor,HomeCraft,12003.49,15481.75,Active
+249,PROD0249,BlueOrbit Women Clothing 249,Fashion,Women Clothing,PeakPro,10265.49,22023.64,Discontinued
+250,PROD0250,DailyGlow Equipment 250,Sports,Equipment,Aster,6796.71,10006.42,Discontinued
+251,PROD0251,BlueOrbit Home Appliances 251,Electronics,Home Appliances,DailyGlow,11768.09,17244.21,Active
+252,PROD0252,DailyGlow Women Clothing 252,Fashion,Women Clothing,Zenith,6131.28,12780.17,Discontinued
+253,PROD0253,BlueOrbit Bags 253,Fashion,Bags,Aster,507.13,693.13,Active
+254,PROD0254,HomeCraft Education 254,Books,Education,Aster,11570.99,20293.46,Discontinued
+255,PROD0255,ReadMore Storage 255,Home & Kitchen,Storage,PeakPro,4482.92,8631.36,Active
+256,PROD0256,NovaTech Fiction 256,Books,Fiction,NovaTech,14182.36,17586.66,Active
+257,PROD0257,Aster Audio 257,Electronics,Audio,HomeCraft,16773.6,25571.88,Active
+258,PROD0258,ReadMore Audio 258,Electronics,Audio,ReadMore,11248.31,16661.84,Active
+259,PROD0259,Zenith Education 259,Books,Education,Aster,5272.16,6624.86,Active
+260,PROD0260,DailyGlow Bags 260,Fashion,Bags,Aster,2202.45,4637.79,Discontinued
+261,PROD0261,UrbanLeaf Technology 261,Books,Technology,Aster,12444.15,26118.21,Discontinued
+262,PROD0262,DailyGlow Mobile Phones 262,Electronics,Mobile Phones,ReadMore,2509.93,3890.38,Active
+263,PROD0263,ReadMore Home Appliances 263,Electronics,Home Appliances,BlueOrbit,12411.14,24932.11,Active
+264,PROD0264,BlueOrbit Skincare 264,Beauty,Skincare,PeakPro,17467.72,37449.64,Active
+265,PROD0265,Vivid Audio 265,Electronics,Audio,DailyGlow,1314.51,1697.94,Active
+266,PROD0266,UrbanLeaf Laptops 266,Electronics,Laptops,PeakPro,17311.43,25737.48,Discontinued
+267,PROD0267,Aster Home Appliances 267,Electronics,Home Appliances,PeakPro,16047.57,25493.58,Active
+268,PROD0268,NovaTech Watches 268,Fashion,Watches,ReadMore,5102.01,8655.32,Active
+269,PROD0269,Vivid Men Clothing 269,Fashion,Men Clothing,ReadMore,11717.34,22093.52,Discontinued
+270,PROD0270,ReadMore Cookware 270,Home & Kitchen,Cookware,UrbanLeaf,4969.23,10906.72,Active
+271,PROD0271,BlueOrbit Fitness 271,Sports,Fitness,NovaTech,2421.25,5271.45,Active
+272,PROD0272,DailyGlow Storage 272,Home & Kitchen,Storage,NovaTech,3657.59,6011.71,Active
+273,PROD0273,DailyGlow Children 273,Books,Children,DailyGlow,6094.58,12148.35,Active
+274,PROD0274,ReadMore Footwear 274,Fashion,Footwear,Vivid,12966.58,22432.21,Active
+275,PROD0275,PeakPro Accessories 275,Electronics,Accessories,Zenith,16544.47,20499.18,Active
+276,PROD0276,UrbanLeaf Laptops 276,Electronics,Laptops,Aster,14527.58,18339.65,Active
+277,PROD0277,UrbanLeaf Laptops 277,Electronics,Laptops,UrbanLeaf,10328.61,14447.58,Active
+278,PROD0278,BlueOrbit Fiction 278,Books,Fiction,UrbanLeaf,13278.14,20025.98,Active
+279,PROD0279,UrbanLeaf Equipment 279,Sports,Equipment,BlueOrbit,11387.57,17052.27,Active
+280,PROD0280,UrbanLeaf Laptops 280,Electronics,Laptops,Aster,3655.42,7067.27,Active
+281,PROD0281,HomeCraft Fiction 281,Books,Fiction,HomeCraft,148.83,294.86,Active
+282,PROD0282,HomeCraft Fiction 282,Books,Fiction,ReadMore,7013.27,12671.05,Active
+283,PROD0283,Vivid Children 283,Books,Children,BlueOrbit,10929.8,14704.6,Active
+284,PROD0284,HomeCraft Makeup 284,Beauty,Makeup,Vivid,9175.91,11318.82,Active
+285,PROD0285,UrbanLeaf Outdoor 285,Sports,Outdoor,HomeCraft,12623.41,23833.14,Active
+286,PROD0286,BlueOrbit Furniture 286,Home & Kitchen,Furniture,Vivid,2990.63,5434.16,Discontinued
+287,PROD0287,PeakPro Sportswear 287,Sports,Sportswear,HomeCraft,3991.19,5641.54,Active
+288,PROD0288,NovaTech Technology 288,Books,Technology,UrbanLeaf,5123.57,6759.67,Discontinued
+289,PROD0289,UrbanLeaf Cookware 289,Home & Kitchen,Cookware,ReadMore,11187.63,22471.35,Active
+290,PROD0290,PeakPro Fiction 290,,Fiction,BlueOrbit,5785.69,11339.69,Active
+291,PROD0291,PeakPro Sportswear 291,Sports,Sportswear,ReadMore,13110.51,19469.33,Active
+292,PROD0292,HomeCraft Haircare 292,Beauty,Haircare,HomeCraft,13760.35,20353.6,Active
+293,PROD0293,PeakPro Audio 293,Electronics,Audio,DailyGlow,7422.4,15393.86,Discontinued
+294,PROD0294,DailyGlow Personal Care 294,Beauty,Personal Care,DailyGlow,2816.11,5420.31,Active
+295,PROD0295,Aster Footwear 295,Fashion,Footwear,DailyGlow,6915.72,14272.41,Active
+296,PROD0296,Aster Accessories 296,Electronics,Accessories,Aster,14261.44,26310.37,Active
+297,PROD0297,Vivid Men Clothing 297,Fashion,Men Clothing,PeakPro,373.7,615.07,Active
+298,PROD0298,Zenith Accessories 298,Electronics,Accessories,Vivid,7108.8,10440.68,Active
+299,PROD0299,DailyGlow Bags 299,Fashion,Bags,Aster,10954.3,18338.53,Discontinued
+300,PROD0300,PeakPro Fiction 300,Books,Fiction,ReadMore,6412.38,8088.01,Active
+301,PROD0301,HomeCraft Women Clothing 301,Fashion,Women Clothing,DailyGlow,9376.23,15648.39,Discontinued
+302,PROD0302,Vivid Audio 302,Electronics,Audio,BlueOrbit,11396.63,17157.74,Discontinued
+303,PROD0303,PeakPro Fitness 303,Sports,Fitness,PeakPro,10816.16,18453.65,Active
+304,PROD0304,ReadMore Kitchen Appliances 304,Home & Kitchen,Kitchen Appliances,PeakPro,17470.12,21248.58,Discontinued
+305,PROD0305,PeakPro Women Clothing 305,Fashion,Women Clothing,ReadMore,17006.82,31848.6,Active
+306,PROD0306,HomeCraft Sportswear 306,,Sportswear,Aster,10423.78,15610.8,Active
+307,PROD0307,HomeCraft Education 307,Books,Education,ReadMore,12769.24,22855.11,Discontinued
+308,PROD0308,Aster Audio 308,Electronics,Audio,BlueOrbit,9236.41,11548.85,Active
+309,PROD0309,Vivid Home Appliances 309,Electronics,Home Appliances,UrbanLeaf,8877.65,15826.45,Discontinued
+310,PROD0310,Aster Makeup 310,Beauty,Makeup,PeakPro,14259.77,20534.37,Active
+311,PROD0311,PeakPro Makeup 311,Beauty,Makeup,BlueOrbit,4082.13,4707.54,Discontinued
+312,PROD0312,ReadMore Outdoor 312,Sports,Outdoor,PeakPro,14123.62,30429.35,Active
+313,PROD0313,UrbanLeaf Education 313,Books,Education,Vivid,17242.44,30647.86,Active
+314,PROD0314,HomeCraft Education 314,Books,Education,DailyGlow,9461.16,15888.46,Discontinued
+315,PROD0315,Vivid Fiction 315,Books,Fiction,NovaTech,5423.33,7399.87,Active
+316,PROD0316,Aster Children 316,Books,Children,ReadMore,1490.48,2441.68,Discontinued
+317,PROD0317,UrbanLeaf Outdoor 317,Sports,Outdoor,Vivid,10721.7,20868.55,Discontinued
+318,PROD0318,Aster Furniture 318,Home & Kitchen,Furniture,BlueOrbit,12736.84,20710.1,Active
+319,PROD0319,Zenith Cookware 319,Home & Kitchen,Cookware,ReadMore,2300.56,4741.74,Active
+320,PROD0320,NovaTech Footwear 320,Fashion,Footwear,DailyGlow,14985.93,23134.99,Active
+321,PROD0321,NovaTech Makeup 321,Beauty,Makeup,Vivid,5932.86,12031.11,Active
+322,PROD0322,Aster Fitness 322,Sports,Fitness,ReadMore,15908.01,19227.25,Active
+323,PROD0323,HomeCraft Laptops 323,Electronics,Laptops,UrbanLeaf,2796.13,4750.4,Active
+324,PROD0324,UrbanLeaf Decor 324,Home & Kitchen,Decor,ReadMore,1534.36,2318.04,Discontinued
+325,PROD0325,DailyGlow Fitness 325,Sports,Fitness,Aster,9482.25,17294.77,Active
+326,PROD0326,Vivid Bags 326,Fashion,Bags,HomeCraft,2930.36,5716.85,Active
+327,PROD0327,HomeCraft Home Appliances 327,Electronics,Home Appliances,ReadMore,514.12,938.29,Active
+328,PROD0328,Aster Laptops 328,Electronics,Laptops,Zenith,13672.82,29361.89,Active
+329,PROD0329,NovaTech Storage 329,Home & Kitchen,Storage,Zenith,13626.86,25261.15,Active
+330,PROD0330,Zenith Skincare 330,Beauty,Skincare,UrbanLeaf,12079.99,22734.31,Active
+331,PROD0331,ReadMore Watches 331,Fashion,Watches,NovaTech,725.22,1008.77,Active
+332,PROD0332,Aster Fiction 332,Books,Fiction,DailyGlow,10501.97,16136.53,Active
+333,PROD0333,BlueOrbit Watches 333,Fashion,Watches,Vivid,211.71,383.0,Active
+334,PROD0334,HomeCraft Sportswear 334,Sports,Sportswear,BlueOrbit,9234.96,12170.35,Active
+335,PROD0335,UrbanLeaf Furniture 335,Home & Kitchen,Furniture,Vivid,5940.88,8456.0,Discontinued
+336,PROD0336,Zenith Accessories 336,Electronics,Accessories,DailyGlow,10892.35,19976.34,Active
+337,PROD0337,HomeCraft Men Clothing 337,Fashion,Men Clothing,HomeCraft,826.55,1648.86,Active
+338,PROD0338,PeakPro Education 338,Books,Education,ReadMore,15968.81,32077.4,Active
+339,PROD0339,Vivid Education 339,Books,Education,HomeCraft,10237.89,21280.47,Active
+340,PROD0340,PeakPro Cookware 340,Home & Kitchen,Cookware,HomeCraft,3958.31,5304.0,Discontinued
+341,PROD0341,DailyGlow Children 341,Books,Children,BlueOrbit,12981.85,21170.52,Active
+342,PROD0342,HomeCraft Personal Care 342,Beauty,Personal Care,UrbanLeaf,10130.07,14684.65,Active
+343,PROD0343,Vivid Mobile Phones 343,Electronics,Mobile Phones,NovaTech,11177.44,22914.02,Active
+344,PROD0344,UrbanLeaf Personal Care 344,Beauty,Personal Care,NovaTech,13139.17,28371.0,Active
+345,PROD0345,PeakPro Women Clothing 345,Fashion,Women Clothing,UrbanLeaf,17479.25,33716.4,Active
+346,PROD0346,UrbanLeaf Skincare 346,Beauty,Skincare,Vivid,5410.66,6421.06,Active
+347,PROD0347,HomeCraft Storage 347,Home & Kitchen,Storage,UrbanLeaf,16747.85,34864.5,Active
+348,PROD0348,HomeCraft Makeup 348,Beauty,Makeup,ReadMore,337.05,418.08,Active
+349,PROD0349,Aster Cookware 349,Home & Kitchen,Cookware,HomeCraft,12675.55,20961.7,Active
+350,PROD0350,ReadMore Personal Care 350,Beauty,Personal Care,DailyGlow,615.77,1029.75,Active
+351,PROD0351,Vivid Home Appliances 351,Electronics,Home Appliances,Vivid,16161.55,29728.21,Discontinued
+352,PROD0352,HomeCraft Footwear 352,Fashion,Footwear,HomeCraft,517.48,742.87,Discontinued
+353,PROD0353,DailyGlow Mobile Phones 353,Electronics,Mobile Phones,Zenith,15733.49,31894.33,Discontinued
+354,PROD0354,PeakPro Men Clothing 354,Fashion,Men Clothing,ReadMore,5214.39,6480.64,Discontinued
+355,PROD0355,Zenith Outdoor 355,Sports,Outdoor,Zenith,6768.95,14193.89,Active
+356,PROD0356,PeakPro Decor 356,Home & Kitchen,Decor,ReadMore,7373.47,12971.57,Active
+357,PROD0357,ReadMore Furniture 357,Home & Kitchen,Furniture,Zenith,14670.96,28450.54,Discontinued
+358,PROD0358,Aster Storage 358,Home & Kitchen,Storage,PeakPro,1629.1,2306.58,Active
+359,PROD0359,Aster Children 359,Books,Children,NovaTech,8157.78,14000.16,Active
+360,PROD0360,Aster Outdoor 360,Sports,Outdoor,BlueOrbit,10810.36,18563.78,Active
+361,PROD0361,UrbanLeaf Bags 361,Fashion,Bags,Zenith,1544.84,2456.18,Active
+362,PROD0362,Zenith Fitness 362,Sports,Fitness,Aster,10392.33,14730.64,Active
+363,PROD0363,PeakPro Technology 363,Books,Technology,Zenith,8846.11,13196.29,Discontinued
+364,PROD0364,DailyGlow Equipment 364,Sports,Equipment,UrbanLeaf,4005.76,6083.51,Active
+365,PROD0365,HomeCraft Children 365,Books,Children,NovaTech,2870.17,5392.02,Active
+366,PROD0366,Vivid Makeup 366,Beauty,Makeup,HomeCraft,16491.92,30999.6,Discontinued
+367,PROD0367,HomeCraft Furniture 367,Home & Kitchen,Furniture,NovaTech,9792.05,12253.93,Active
+368,PROD0368,UrbanLeaf Audio 368,Electronics,Audio,UrbanLeaf,2249.67,3025.81,Active
+369,PROD0369,DailyGlow Skincare 369,Beauty,Skincare,NovaTech,7640.76,11655.14,Active
+370,PROD0370,BlueOrbit Storage 370,Home & Kitchen,Storage,BlueOrbit,6798.49,9986.82,Discontinued
+371,PROD0371,ReadMore Fiction 371,Books,Fiction,PeakPro,12249.78,26653.86,Active
+372,PROD0372,DailyGlow Audio 372,Electronics,Audio,Zenith,12635.32,25955.9,Active
+373,PROD0373,NovaTech Haircare 373,Beauty,Haircare,DailyGlow,17088.27,31939.52,Active
+374,PROD0374,UrbanLeaf Skincare 374,Beauty,Skincare,HomeCraft,8589.7,14782.2,Active
+375,PROD0375,ReadMore Personal Care 375,Beauty,Personal Care,NovaTech,13503.02,18950.78,Active
+376,PROD0376,HomeCraft Kitchen Appliances 376,Home & Kitchen,Kitchen Appliances,BlueOrbit,14006.77,28677.1,Discontinued
+377,PROD0377,,Electronics,Mobile Phones,Zenith,12334.12,21869.63,Discontinued
+378,PROD0378,BlueOrbit Home Appliances 378,Electronics,Home Appliances,DailyGlow,3327.7,4786.82,Active
+379,PROD0379,Aster Kitchen Appliances 379,Home & Kitchen,Kitchen Appliances,ReadMore,2188.62,3704.4,Active
+380,PROD0380,UrbanLeaf Men Clothing 380,Fashion,Men Clothing,Aster,5281.94,7912.27,Active
+381,PROD0381,Aster Bags 381,Fashion,Bags,DailyGlow,8793.55,10165.14,Active
+382,PROD0382,BlueOrbit Furniture 382,Home & Kitchen,Furniture,ReadMore,4083.73,8407.76,Active
+383,PROD0383,UrbanLeaf Children 383,Books,Children,UrbanLeaf,14566.86,31252.37,Active
+384,PROD0384,BlueOrbit Women Clothing 384,Fashion,Women Clothing,NovaTech,13347.19,28616.46,Discontinued
+385,PROD0385,,Beauty,Haircare,PeakPro,14314.53,22924.32,Active
+386,PROD0386,DailyGlow Personal Care 386,,Personal Care,UrbanLeaf,680.98,1095.09,Active
+387,PROD0387,ReadMore Audio 387,Electronics,Audio,DailyGlow,15809.84,29215.6,Active
+388,PROD0388,Aster Men Clothing 388,Fashion,Men Clothing,HomeCraft,512.04,635.29,Discontinued
+389,PROD0389,Aster Technology 389,Books,Technology,BlueOrbit,10068.04,16630.12,Discontinued
+390,PROD0390,Vivid Home Appliances 390,Electronics,Home Appliances,Aster,792.42,1079.73,Discontinued
+391,PROD0391,UrbanLeaf Audio 391,Electronics,Audio,Zenith,1155.09,2284.18,Active
+392,PROD0392,PeakPro Fitness 392,Sports,Fitness,HomeCraft,5515.93,11043.08,Discontinued
+393,PROD0393,HomeCraft Women Clothing 393,Fashion,Women Clothing,UrbanLeaf,11979.53,19792.45,Active
+394,PROD0394,Zenith Skincare 394,Beauty,Skincare,Aster,2698.33,3462.78,Active
+395,PROD0395,DailyGlow Skincare 395,Beauty,Skincare,PeakPro,10225.54,14412.09,Active
+396,PROD0396,PeakPro Storage 396,Home & Kitchen,Storage,DailyGlow,1149.34,1842.93,Active
+397,PROD0397,HomeCraft Footwear 397,Fashion,Footwear,Aster,7082.71,12655.09,Discontinued
+398,PROD0398,Aster Equipment 398,Sports,Equipment,HomeCraft,11657.05,22652.0,Active
+399,PROD0399,UrbanLeaf Skincare 399,Beauty,Skincare,Zenith,7834.73,9264.25,Active
+400,PROD0400,Vivid Education 400,Books,Education,DailyGlow,13930.69,16604.63,Active
+401,PROD0401,PeakPro Haircare 401,Beauty,Haircare,Vivid,5518.66,9448.25,Discontinued
+402,PROD0402,BlueOrbit Equipment 402,Sports,Equipment,Zenith,6998.8,14450.54,Active
+403,PROD0403,PeakPro Haircare 403,Beauty,Haircare,Zenith,1710.5,2846.54,Active
+404,PROD0404,BlueOrbit Decor 404,Home & Kitchen,Decor,Zenith,16820.16,34792.32,Active
+405,PROD0405,PeakPro Decor 405,Home & Kitchen,Decor,Vivid,16337.34,28497.48,Active
+406,PROD0406,BlueOrbit Kitchen Appliances 406,Home & Kitchen,Kitchen Appliances,DailyGlow,12195.71,17591.68,Active
+407,PROD0407,HomeCraft Outdoor 407,Sports,Outdoor,PeakPro,14456.22,27072.87,Active
+408,PROD0408,Vivid Bags 408,Fashion,Bags,HomeCraft,10504.94,13993.49,Active
+409,PROD0409,ReadMore Sportswear 409,Sports,Sportswear,PeakPro,3360.75,6149.67,Active
+410,PROD0410,ReadMore Personal Care 410,Beauty,Personal Care,Zenith,12929.38,27528.05,Active
+411,PROD0411,DailyGlow Footwear 411,Fashion,Footwear,Zenith,10939.23,15480.79,Discontinued
+412,PROD0412,ReadMore Mobile Phones 412,Electronics,Mobile Phones,ReadMore,3465.59,7384.58,Active
+413,PROD0413,DailyGlow Equipment 413,Sports,Equipment,ReadMore,3649.49,4392.32,Active
+414,PROD0414,Aster Personal Care 414,Beauty,Personal Care,UrbanLeaf,7012.97,8944.46,Active
+415,PROD0415,Zenith Mobile Phones 415,Electronics,Mobile Phones,Zenith,15261.37,21995.05,Active
+416,PROD0416,HomeCraft Men Clothing 416,Fashion,Men Clothing,NovaTech,16669.4,31189.46,Active
+417,PROD0417,Vivid Mobile Phones 417,,Mobile Phones,Vivid,6129.9,11068.01,Discontinued
+418,PROD0418,Vivid Women Clothing 418,Fashion,Women Clothing,Zenith,4030.24,7189.32,Active
+419,PROD0419,HomeCraft Women Clothing 419,Fashion,Women Clothing,Aster,491.34,866.39,Discontinued
+420,PROD0420,UrbanLeaf Watches 420,Fashion,Watches,BlueOrbit,11124.04,23941.13,Active
+421,PROD0421,HomeCraft Skincare 421,Beauty,Skincare,HomeCraft,1794.65,3656.87,Discontinued
+422,PROD0422,Vivid Outdoor 422,Sports,Outdoor,UrbanLeaf,16062.58,33948.37,Active
+423,PROD0423,DailyGlow Footwear 423,Fashion,Footwear,ReadMore,7878.66,16182.3,Active
+424,PROD0424,ReadMore Men Clothing 424,Fashion,Men Clothing,ReadMore,15263.3,24100.16,Active
+425,PROD0425,NovaTech Children 425,Books,Children,Zenith,15322.51,29698.53,Active
+426,PROD0426,PeakPro Bags 426,Fashion,Bags,PeakPro,7904.77,16354.21,Active
+427,PROD0427,PeakPro Personal Care 427,Beauty,Personal Care,Aster,15100.88,26983.49,Active
+428,PROD0428,HomeCraft Equipment 428,Sports,Equipment,PeakPro,3097.4,4875.95,Active
+429,PROD0429,HomeCraft Haircare 429,Beauty,Haircare,DailyGlow,4537.88,6603.58,Discontinued
+430,PROD0430,ReadMore Home Appliances 430,Electronics,Home Appliances,NovaTech,4453.79,8384.08,Discontinued
+431,PROD0431,DailyGlow Sportswear 431,Sports,Sportswear,ReadMore,6522.61,7641.36,Discontinued
+432,PROD0432,PeakPro Accessories 432,Electronics,Accessories,Vivid,4648.27,6461.02,Discontinued
+433,PROD0433,Zenith Women Clothing 433,Fashion,Women Clothing,BlueOrbit,4006.93,7071.31,Active
+434,PROD0434,UrbanLeaf Accessories 434,Electronics,Accessories,Aster,6613.13,12887.31,Active
+435,PROD0435,Vivid Fitness 435,Sports,Fitness,ReadMore,4567.01,7770.84,Active
+436,PROD0436,,Home & Kitchen,Furniture,HomeCraft,15464.32,22306.34,Discontinued
+437,PROD0437,UrbanLeaf Furniture 437,Home & Kitchen,Furniture,BlueOrbit,9407.5,13108.47,Active
+438,PROD0438,DailyGlow Outdoor 438,Sports,Outdoor,Aster,5245.31,8622.03,Active
+439,PROD0439,UrbanLeaf Laptops 439,Electronics,Laptops,Vivid,10879.21,13391.22,Active
+440,PROD0440,PeakPro Fitness 440,Sports,Fitness,Aster,14040.74,24306.07,Active
+441,PROD0441,Aster Outdoor 441,Sports,Outdoor,Vivid,4481.99,5195.45,Active
+442,PROD0442,ReadMore Fitness 442,Sports,Fitness,Aster,7137.0,9459.03,Active
+443,PROD0443,Vivid Watches 443,Fashion,Watches,ReadMore,15030.3,26341.47,Active
+444,PROD0444,Aster Makeup 444,Beauty,Makeup,BlueOrbit,12806.95,24321.69,Active
+445,PROD0445,Zenith Accessories 445,Electronics,Accessories,ReadMore,2515.4,3651.26,Discontinued
+446,PROD0446,Zenith Equipment 446,Sports,Equipment,PeakPro,16007.17,26250.98,Discontinued
+447,PROD0447,ReadMore Kitchen Appliances 447,Home & Kitchen,Kitchen Appliances,Aster,16868.71,22355.09,Active
+448,PROD0448,Vivid Men Clothing 448,Fashion,Men Clothing,UrbanLeaf,10828.38,16631.05,Discontinued
+449,PROD0449,ReadMore Personal Care 449,Beauty,Personal Care,HomeCraft,5447.36,6401.03,Active
+450,PROD0450,ReadMore Bags 450,Fashion,Bags,BlueOrbit,13969.29,27070.6,Active
+451,PROD0451,HomeCraft Technology 451,Books,Technology,ReadMore,7182.79,9333.54,Active
+452,PROD0452,HomeCraft Personal Care 452,Beauty,Personal Care,ReadMore,8436.97,13823.68,Active
+453,PROD0453,UrbanLeaf Skincare 453,Beauty,Skincare,Vivid,4476.96,5832.65,Active
+454,PROD0454,DailyGlow Audio 454,Electronics,Audio,UrbanLeaf,8414.4,13091.84,Active
+455,PROD0455,ReadMore Kitchen Appliances 455,Home & Kitchen,Kitchen Appliances,UrbanLeaf,9964.79,11883.52,Active
+456,PROD0456,NovaTech Furniture 456,Home & Kitchen,Furniture,UrbanLeaf,5641.32,9489.0,Active
+457,PROD0457,,Books,Technology,PeakPro,1153.17,1943.07,Active
+458,PROD0458,PeakPro Personal Care 458,Beauty,Personal Care,BlueOrbit,6066.01,10879.83,Active
+459,PROD0459,UrbanLeaf Decor 459,Home & Kitchen,Decor,ReadMore,992.42,1680.02,Discontinued
+460,PROD0460,BlueOrbit Skincare 460,Beauty,Skincare,Zenith,12020.45,20739.96,Active
+461,PROD0461,Vivid Bags 461,Fashion,Bags,Aster,5996.32,11392.92,Active
+462,PROD0462,HomeCraft Men Clothing 462,Fashion,Men Clothing,NovaTech,11134.39,16028.49,Active
+463,PROD0463,BlueOrbit Cookware 463,Home & Kitchen,Cookware,HomeCraft,17167.79,23248.93,Discontinued
+464,PROD0464,HomeCraft Bags 464,Fashion,Bags,NovaTech,9883.24,14013.5,Active
+465,PROD0465,UrbanLeaf Men Clothing 465,Fashion,Men Clothing,HomeCraft,4837.9,8015.42,Discontinued
+466,PROD0466,PeakPro Bags 466,Fashion,Bags,BlueOrbit,2127.13,3941.33,Active
+467,PROD0467,PeakPro Haircare 467,Beauty,Haircare,PeakPro,10420.62,17978.92,Active
+468,PROD0468,HomeCraft Technology 468,Books,Technology,HomeCraft,14526.91,28577.5,Active
+469,PROD0469,Vivid Personal Care 469,Beauty,Personal Care,ReadMore,4957.62,10594.12,Discontinued
+470,PROD0470,UrbanLeaf Home Appliances 470,Electronics,Home Appliances,Aster,5462.14,11231.7,Active
+471,PROD0471,UrbanLeaf Women Clothing 471,Fashion,Women Clothing,Zenith,8401.11,11013.19,Active
+472,PROD0472,UrbanLeaf Personal Care 472,Beauty,Personal Care,HomeCraft,7593.7,11373.64,Active
+473,PROD0473,PeakPro Equipment 473,Sports,Equipment,NovaTech,17076.97,31524.54,Discontinued
+474,PROD0474,NovaTech Personal Care 474,Beauty,Personal Care,PeakPro,2840.5,4677.83,Active
+475,PROD0475,ReadMore Audio 475,Electronics,Audio,DailyGlow,4303.43,8921.27,Active
+476,PROD0476,BlueOrbit Personal Care 476,Beauty,Personal Care,Aster,15302.15,22200.22,Active
+477,PROD0477,UrbanLeaf Watches 477,Fashion,Watches,UrbanLeaf,5942.4,9185.11,Active
+478,PROD0478,UrbanLeaf Mobile Phones 478,Electronics,Mobile Phones,Aster,2768.83,4430.04,Active
+479,PROD0479,PeakPro Accessories 479,Electronics,Accessories,PeakPro,3262.11,4208.64,Active
+480,PROD0480,NovaTech Laptops 480,Electronics,Laptops,BlueOrbit,16080.4,24066.71,Active
+481,PROD0481,Aster Home Appliances 481,Electronics,Home Appliances,DailyGlow,83.82,177.59,Discontinued
+482,PROD0482,Zenith Audio 482,Electronics,Audio,UrbanLeaf,10713.19,19243.11,Active
+483,PROD0483,Aster Men Clothing 483,Fashion,Men Clothing,Zenith,8365.07,17106.7,Active
+484,PROD0484,PeakPro Makeup 484,Beauty,Makeup,Aster,12427.45,14709.57,Discontinued
+485,PROD0485,DailyGlow Haircare 485,Beauty,Haircare,DailyGlow,17134.55,25217.24,Active
+486,PROD0486,Aster Decor 486,Home & Kitchen,Decor,NovaTech,3853.01,6297.17,Active
+487,PROD0487,ReadMore Home Appliances 487,Electronics,Home Appliances,Aster,15762.54,20571.12,Active
+488,PROD0488,PeakPro Fiction 488,Books,Fiction,BlueOrbit,5141.96,7709.67,Active
+489,PROD0489,Zenith Children 489,Books,Children,BlueOrbit,7881.2,10078.08,Active
+490,PROD0490,PeakPro Education 490,Books,Education,Aster,16128.97,29661.03,Discontinued
+491,PROD0491,Vivid Footwear 491,Fashion,Footwear,DailyGlow,1263.71,1494.9,Active
+492,PROD0492,PeakPro Personal Care 492,Beauty,Personal Care,ReadMore,11877.26,18615.99,Active
+493,PROD0493,BlueOrbit Storage 493,Home & Kitchen,Storage,Aster,11878.61,25609.91,Active
+494,PROD0494,PeakPro Footwear 494,Fashion,Footwear,Aster,7531.15,12511.04,Active
+495,PROD0495,Vivid Women Clothing 495,Fashion,Women Clothing,HomeCraft,9269.1,15480.56,Active
+496,PROD0496,PeakPro Skincare 496,Beauty,Skincare,BlueOrbit,13893.81,25191.07,Active
+497,PROD0497,Zenith Cookware 497,Home & Kitchen,Cookware,HomeCraft,1954.38,3830.87,Active
+498,PROD0498,Zenith Footwear 498,Fashion,Footwear,Vivid,12271.97,25165.67,Discontinued
+499,PROD0499,NovaTech Outdoor 499,Sports,Outdoor,ReadMore,7874.08,16908.07,Active
+500,PROD0500,DailyGlow Equipment 500,Sports,Equipment,BlueOrbit,877.68,1315.85,Active
+501,PROD0501,BlueOrbit Personal Care 501,Beauty,Personal Care,BlueOrbit,16728.55,35294.07,Active
+502,PROD0502,NovaTech Kitchen Appliances 502,Home & Kitchen,Kitchen Appliances,HomeCraft,4074.36,5817.92,Active
+503,PROD0503,HomeCraft Haircare 503,Beauty,Haircare,ReadMore,156.79,218.05,Active
+504,PROD0504,Vivid Skincare 504,Beauty,Skincare,Zenith,7785.79,16790.6,Discontinued
+505,PROD0505,Vivid Home Appliances 505,Electronics,Home Appliances,BlueOrbit,15644.34,30027.55,Active
+506,PROD0506,UrbanLeaf Makeup 506,Beauty,Makeup,HomeCraft,9650.89,16695.82,Discontinued
+507,PROD0507,NovaTech Sportswear 507,Sports,Sportswear,DailyGlow,3256.08,5987.63,Active
+508,PROD0508,Aster Furniture 508,Home & Kitchen,Furniture,Vivid,17042.69,19969.35,Active
+509,PROD0509,DailyGlow Technology 509,Books,Technology,HomeCraft,12118.85,19224.79,Active
+510,PROD0510,Zenith Cookware 510,,Cookware,Zenith,13790.46,20040.54,Active
+511,PROD0511,NovaTech Laptops 511,Electronics,Laptops,HomeCraft,15728.12,32174.73,Active
+512,PROD0512,UrbanLeaf Furniture 512,Home & Kitchen,Furniture,Zenith,2111.6,3428.93,Discontinued
+513,PROD0513,UrbanLeaf Fitness 513,Sports,Fitness,PeakPro,8703.85,15624.14,Active
+514,PROD0514,Vivid Furniture 514,Home & Kitchen,Furniture,NovaTech,7030.82,9482.93,Active
+515,PROD0515,Zenith Laptops 515,Electronics,Laptops,HomeCraft,2692.97,3550.3,Discontinued
+516,PROD0516,DailyGlow Technology 516,Books,Technology,UrbanLeaf,613.82,1255.99,Discontinued
+517,PROD0517,BlueOrbit Women Clothing 517,Fashion,Women Clothing,UrbanLeaf,3487.37,6344.79,Active
+518,PROD0518,PeakPro Children 518,Books,Children,PeakPro,10069.64,16421.02,Active
+519,PROD0519,PeakPro Mobile Phones 519,Electronics,Mobile Phones,NovaTech,8196.14,9457.59,Active
+520,PROD0520,PeakPro Technology 520,Books,Technology,ReadMore,7526.36,15273.96,Active
+521,PROD0521,UrbanLeaf Men Clothing 521,Fashion,Men Clothing,BlueOrbit,10736.1,18675.26,Active
+522,PROD0522,PeakPro Personal Care 522,Beauty,Personal Care,UrbanLeaf,10000.24,17292.26,Active
+523,PROD0523,DailyGlow Technology 523,Books,Technology,Vivid,4488.99,7693.84,Active
+524,PROD0524,Aster Mobile Phones 524,Electronics,Mobile Phones,Vivid,16907.75,31246.62,Discontinued
+525,PROD0525,UrbanLeaf Footwear 525,Fashion,Footwear,Zenith,6171.75,9767.6,Active
+526,PROD0526,NovaTech Accessories 526,Electronics,Accessories,NovaTech,5606.26,8212.11,Active
+527,PROD0527,Zenith Furniture 527,Home & Kitchen,Furniture,BlueOrbit,12835.46,26479.3,Active
+528,PROD0528,PeakPro Cookware 528,Home & Kitchen,Cookware,PeakPro,1785.22,2548.24,Active
+529,PROD0529,HomeCraft Watches 529,Fashion,Watches,NovaTech,3884.6,7731.87,Active
+530,PROD0530,UrbanLeaf Kitchen Appliances 530,Home & Kitchen,Kitchen Appliances,Zenith,13606.74,28691.47,Active
+531,PROD0531,NovaTech Sportswear 531,Sports,Sportswear,Vivid,1879.81,2958.51,Discontinued
+532,PROD0532,UrbanLeaf Audio 532,Electronics,Audio,UrbanLeaf,4901.34,5904.43,Active
+533,PROD0533,DailyGlow Accessories 533,Electronics,Accessories,Zenith,842.05,1684.08,Active
+534,PROD0534,HomeCraft Furniture 534,Home & Kitchen,Furniture,UrbanLeaf,10668.1,18554.49,Active
+535,PROD0535,UrbanLeaf Women Clothing 535,Fashion,Women Clothing,NovaTech,11700.86,20446.85,Discontinued
+536,PROD0536,Zenith Women Clothing 536,Fashion,Women Clothing,HomeCraft,3115.1,6713.53,Discontinued
+537,PROD0537,HomeCraft Home Appliances 537,Electronics,Home Appliances,ReadMore,15761.3,27669.36,Active
+538,PROD0538,HomeCraft Accessories 538,Electronics,Accessories,Zenith,3861.25,7144.19,Active
+539,PROD0539,BlueOrbit Furniture 539,Home & Kitchen,Furniture,Vivid,7329.01,12974.61,Active
+540,PROD0540,DailyGlow Watches 540,Fashion,Watches,Vivid,15422.03,19753.79,Discontinued
+541,PROD0541,Vivid Mobile Phones 541,Electronics,Mobile Phones,Aster,7347.37,9924.26,Active
+542,PROD0542,NovaTech Fiction 542,Books,Fiction,HomeCraft,17411.76,24571.81,Active
+543,PROD0543,Aster Fiction 543,Books,Fiction,HomeCraft,13184.04,24631.37,Active
+544,PROD0544,UrbanLeaf Home Appliances 544,Electronics,Home Appliances,NovaTech,130.49,178.86,Discontinued
+545,PROD0545,UrbanLeaf Audio 545,Electronics,Audio,PeakPro,3777.5,4916.8,Active
+546,PROD0546,ReadMore Personal Care 546,Beauty,Personal Care,HomeCraft,11898.6,22182.92,Active
+547,PROD0547,HomeCraft Bags 547,Fashion,Bags,ReadMore,6408.95,13224.54,Discontinued
+548,PROD0548,ReadMore Storage 548,Home & Kitchen,Storage,Aster,956.89,1103.5,Active
+549,PROD0549,UrbanLeaf Accessories 549,Electronics,Accessories,Vivid,9475.13,12924.38,Active
+550,PROD0550,ReadMore Decor 550,Home & Kitchen,Decor,Zenith,3252.92,6367.61,Active
+551,PROD0551,ReadMore Equipment 551,Sports,Equipment,HomeCraft,6313.35,11531.1,Active
+552,PROD0552,ReadMore Personal Care 552,Beauty,Personal Care,Aster,4911.94,8126.16,Active
+553,PROD0553,Zenith Bags 553,Fashion,Bags,Zenith,6971.7,15238.87,Active
+554,PROD0554,UrbanLeaf Audio 554,Electronics,Audio,Vivid,13004.67,22083.62,Active
+555,PROD0555,UrbanLeaf Children 555,Books,Children,HomeCraft,443.77,774.61,Active
+556,PROD0556,Zenith Furniture 556,Home & Kitchen,Furniture,BlueOrbit,13658.65,25294.03,Active
+557,PROD0557,NovaTech Children 557,Books,Children,PeakPro,17595.94,20297.61,Discontinued
+558,PROD0558,UrbanLeaf Sportswear 558,Sports,Sportswear,Vivid,106.17,143.66,Discontinued
+559,PROD0559,BlueOrbit Decor 559,Home & Kitchen,Decor,BlueOrbit,10584.57,19161.13,Active
+560,PROD0560,HomeCraft Accessories 560,Electronics,Accessories,PeakPro,8535.63,11575.02,Active
+561,PROD0561,PeakPro Decor 561,Home & Kitchen,Decor,ReadMore,8527.2,11965.58,Active
+562,PROD0562,Aster Skincare 562,Beauty,Skincare,HomeCraft,12439.95,15653.84,Discontinued
+563,PROD0563,UrbanLeaf Laptops 563,Electronics,Laptops,UrbanLeaf,8450.13,14464.34,Discontinued
+564,PROD0564,PeakPro Education 564,Books,Education,UrbanLeaf,4035.52,5549.89,Active
+565,PROD0565,Vivid Cookware 565,Home & Kitchen,Cookware,BlueOrbit,16534.21,26117.36,Discontinued
+566,PROD0566,UrbanLeaf Men Clothing 566,Fashion,Men Clothing,UrbanLeaf,6187.39,8653.34,Active
+567,PROD0567,Zenith Outdoor 567,Sports,Outdoor,Aster,871.54,1632.78,Active
+568,PROD0568,UrbanLeaf Makeup 568,Beauty,Makeup,UrbanLeaf,14339.34,29852.24,Active
+569,PROD0569,PeakPro Sportswear 569,Sports,Sportswear,ReadMore,81.66,153.62,Active
+570,PROD0570,Vivid Mobile Phones 570,Electronics,Mobile Phones,HomeCraft,17654.23,30900.01,Active
+571,PROD0571,HomeCraft Women Clothing 571,Fashion,Women Clothing,HomeCraft,13295.55,25514.99,Active
+572,PROD0572,HomeCraft Footwear 572,Fashion,Footwear,BlueOrbit,8338.52,15382.44,Active
+573,PROD0573,PeakPro Mobile Phones 573,Electronics,Mobile Phones,Vivid,13085.33,24996.45,Discontinued
+574,PROD0574,DailyGlow Men Clothing 574,Fashion,Men Clothing,NovaTech,15018.46,19779.65,Active
+575,PROD0575,DailyGlow Cookware 575,Home & Kitchen,Cookware,UrbanLeaf,9631.89,17998.74,Active
+576,PROD0576,DailyGlow Women Clothing 576,Fashion,Women Clothing,HomeCraft,1391.98,2207.41,Active
+577,PROD0577,Zenith Kitchen Appliances 577,Home & Kitchen,Kitchen Appliances,BlueOrbit,12869.9,26743.91,Active
+578,PROD0578,BlueOrbit Makeup 578,Beauty,Makeup,HomeCraft,14931.66,26488.51,Discontinued
+579,PROD0579,Vivid Makeup 579,Beauty,Makeup,PeakPro,11028.2,21884.94,Active
+580,PROD0580,NovaTech Outdoor 580,Sports,Outdoor,HomeCraft,16677.74,33158.97,Discontinued
+581,PROD0581,UrbanLeaf Storage 581,Home & Kitchen,Storage,BlueOrbit,13924.24,22809.46,Active
+582,PROD0582,Zenith Education 582,Books,Education,UrbanLeaf,16222.89,22569.69,Discontinued
+583,PROD0583,HomeCraft Makeup 583,Beauty,Makeup,Aster,1026.74,1374.58,Active
+584,PROD0584,UrbanLeaf Home Appliances 584,Electronics,Home Appliances,HomeCraft,15460.79,26605.76,Active
+585,PROD0585,PeakPro Kitchen Appliances 585,Home & Kitchen,Kitchen Appliances,Zenith,9713.19,13818.38,Active
+586,PROD0586,HomeCraft Men Clothing 586,Fashion,Men Clothing,Aster,7744.76,15820.66,Active
+587,PROD0587,UrbanLeaf Fiction 587,Books,Fiction,DailyGlow,9361.75,16908.09,Active
+588,PROD0588,PeakPro Technology 588,Books,Technology,NovaTech,8339.31,15556.2,Active
+589,PROD0589,NovaTech Mobile Phones 589,Electronics,Mobile Phones,UrbanLeaf,13973.45,26206.2,Active
+590,PROD0590,ReadMore Watches 590,Fashion,Watches,UrbanLeaf,1532.65,2869.66,Discontinued
+591,PROD0591,BlueOrbit Sportswear 591,Sports,Sportswear,NovaTech,1105.88,2004.28,Active
+592,PROD0592,Zenith Decor 592,Home & Kitchen,Decor,Vivid,6872.49,8734.35,Active
+593,PROD0593,BlueOrbit Furniture 593,Home & Kitchen,Furniture,BlueOrbit,1603.92,3213.3,Discontinued
+594,PROD0594,Aster Storage 594,Home & Kitchen,Storage,Aster,9438.22,18464.81,Active
+595,PROD0595,Zenith Fitness 595,Sports,Fitness,DailyGlow,5708.92,9375.86,Discontinued
+596,PROD0596,Vivid Mobile Phones 596,Electronics,Mobile Phones,HomeCraft,10817.87,12472.3,Discontinued
+597,PROD0597,Vivid Decor 597,Home & Kitchen,Decor,Zenith,1669.3,3188.52,Active
+598,PROD0598,Aster Personal Care 598,Beauty,Personal Care,Vivid,10168.99,14212.1,Active
+599,PROD0599,Aster Decor 599,Home & Kitchen,Decor,BlueOrbit,11930.92,18308.25,Discontinued
+600,PROD0600,ReadMore Fiction 600,Books,Fiction,NovaTech,9981.58,11891.5,Discontinued
+601,PROD0601,Zenith Women Clothing 601,Fashion,Women Clothing,ReadMore,7430.49,15223.79,Active
+602,PROD0602,Zenith Home Appliances 602,Electronics,Home Appliances,Aster,14032.76,30181.11,Active
+603,PROD0603,UrbanLeaf Mobile Phones 603,Electronics,Mobile Phones,DailyGlow,4879.17,5851.76,Active
+604,PROD0604,NovaTech Fitness 604,Sports,Fitness,Vivid,16032.47,33844.49,Active
+605,PROD0605,HomeCraft Education 605,Books,Education,Zenith,9890.8,16293.35,Active
+606,PROD0606,Vivid Makeup 606,Beauty,Makeup,HomeCraft,9547.52,11622.9,Active
+607,PROD0607,Vivid Fiction 607,Books,Fiction,Aster,2615.7,4106.88,Active
+608,PROD0608,DailyGlow Haircare 608,Beauty,Haircare,Aster,2921.98,4104.95,Active
+609,PROD0609,Vivid Children 609,Books,Children,UrbanLeaf,3912.63,5771.38,Discontinued
+610,PROD0610,DailyGlow Accessories 610,Electronics,Accessories,Aster,5305.93,11573.92,Active
+611,PROD0611,DailyGlow Decor 611,Home & Kitchen,Decor,HomeCraft,15603.62,18637.51,Active
+612,PROD0612,NovaTech Kitchen Appliances 612,Home & Kitchen,Kitchen Appliances,UrbanLeaf,12322.65,17972.89,Discontinued
+613,PROD0613,Vivid Haircare 613,Beauty,Haircare,Zenith,7448.55,10754.05,Active
+614,PROD0614,Zenith Men Clothing 614,Fashion,Men Clothing,Zenith,6681.22,11584.53,Active
+615,PROD0615,BlueOrbit Decor 615,Home & Kitchen,Decor,NovaTech,13080.86,16886.95,Active
+616,PROD0616,Vivid Audio 616,Electronics,Audio,HomeCraft,12387.95,14994.37,Active
+617,PROD0617,,Fashion,Women Clothing,Zenith,17457.6,35179.41,Active
+618,PROD0618,HomeCraft Sportswear 618,Sports,Sportswear,Aster,15911.97,20340.1,Active
+619,PROD0619,ReadMore Mobile Phones 619,Electronics,Mobile Phones,UrbanLeaf,12826.6,20875.05,Active
+620,PROD0620,HomeCraft Outdoor 620,Sports,Outdoor,ReadMore,4400.45,5482.92,Active
+621,PROD0621,NovaTech Bags 621,Fashion,Bags,DailyGlow,11620.99,25559.39,Active
+622,PROD0622,BlueOrbit Fiction 622,Books,Fiction,Zenith,17215.29,36393.76,Discontinued
+623,PROD0623,DailyGlow Storage 623,Home & Kitchen,Storage,Zenith,1787.92,3859.72,Active
+624,PROD0624,NovaTech Laptops 624,Electronics,Laptops,BlueOrbit,3819.97,4499.53,Active
+625,PROD0625,BlueOrbit Storage 625,Home & Kitchen,Storage,Zenith,2087.3,2680.72,Active
+626,PROD0626,ReadMore Bags 626,Fashion,Bags,Vivid,6062.63,11025.95,Active
+627,PROD0627,NovaTech Fitness 627,Sports,Fitness,BlueOrbit,17289.8,36366.22,Active
+628,PROD0628,NovaTech Haircare 628,Beauty,Haircare,UrbanLeaf,11006.59,16653.88,Active
+629,PROD0629,BlueOrbit Fitness 629,Sports,Fitness,Vivid,14568.56,30075.1,Active
+630,PROD0630,ReadMore Sportswear 630,Sports,Sportswear,PeakPro,4127.13,6466.6,Active
+631,PROD0631,Aster Outdoor 631,Sports,Outdoor,Aster,13636.86,21514.1,Active
+632,PROD0632,PeakPro Outdoor 632,Sports,Outdoor,PeakPro,1397.15,2268.77,Discontinued
+633,PROD0633,Vivid Mobile Phones 633,Electronics,Mobile Phones,Aster,4652.24,5528.29,Discontinued
+634,PROD0634,PeakPro Fiction 634,Books,Fiction,HomeCraft,14946.13,27082.42,Discontinued
+635,PROD0635,NovaTech Personal Care 635,Beauty,Personal Care,Zenith,7881.85,15608.18,Active
+636,PROD0636,NovaTech Laptops 636,Electronics,Laptops,HomeCraft,7723.17,15746.49,Active
+637,PROD0637,BlueOrbit Outdoor 637,Sports,Outdoor,UrbanLeaf,6554.89,10276.24,Active
+638,PROD0638,HomeCraft Makeup 638,Beauty,Makeup,UrbanLeaf,12353.55,15149.32,Active
+639,PROD0639,DailyGlow Footwear 639,Fashion,Footwear,Zenith,16163.09,24625.84,Active
+640,PROD0640,DailyGlow Skincare 640,Beauty,Skincare,Zenith,8778.12,17905.64,Active
+641,PROD0641,Vivid Outdoor 641,Sports,Outdoor,NovaTech,17711.84,35830.36,Active
+642,PROD0642,Zenith Footwear 642,Fashion,Footwear,ReadMore,16142.78,18648.25,Active
+643,PROD0643,Zenith Decor 643,Home & Kitchen,Decor,Zenith,4334.67,8911.97,Active
+644,PROD0644,BlueOrbit Skincare 644,Beauty,Skincare,UrbanLeaf,3878.34,7087.25,Active
+645,PROD0645,BlueOrbit Audio 645,Electronics,Audio,NovaTech,8171.49,15351.5,Active
+646,PROD0646,Aster Fitness 646,Sports,Fitness,NovaTech,14474.89,20989.35,Discontinued
+647,PROD0647,BlueOrbit Kitchen Appliances 647,Home & Kitchen,Kitchen Appliances,BlueOrbit,14547.26,22882.81,Discontinued
+648,PROD0648,Zenith Equipment 648,Sports,Equipment,BlueOrbit,15662.87,28813.57,Discontinued
+649,PROD0649,PeakPro Home Appliances 649,Electronics,Home Appliances,BlueOrbit,5376.21,9204.22,Discontinued
+650,PROD0650,Vivid Education 650,Books,Education,NovaTech,2713.02,4730.44,Active
+651,PROD0651,UrbanLeaf Outdoor 651,Sports,Outdoor,Aster,17162.93,35785.85,Active
+652,PROD0652,BlueOrbit Furniture 652,Home & Kitchen,Furniture,Zenith,13990.74,22404.33,Active
+653,PROD0653,DailyGlow Skincare 653,Beauty,Skincare,UrbanLeaf,17821.21,29344.88,Discontinued
+654,PROD0654,HomeCraft Skincare 654,Beauty,Skincare,Vivid,11583.49,15436.28,Active
+655,PROD0655,PeakPro Outdoor 655,Sports,Outdoor,HomeCraft,5917.94,10922.57,Active
+656,PROD0656,NovaTech Fiction 656,Books,Fiction,PeakPro,15060.6,32831.86,Discontinued
+657,PROD0657,BlueOrbit Fiction 657,Books,Fiction,BlueOrbit,17670.24,37060.87,Discontinued
+658,PROD0658,Aster Cookware 658,Home & Kitchen,Cookware,DailyGlow,9922.6,20256.2,Active
+659,PROD0659,Zenith Outdoor 659,Sports,Outdoor,DailyGlow,7859.89,11234.46,Discontinued
+660,PROD0660,HomeCraft Storage 660,Home & Kitchen,Storage,NovaTech,11375.92,24112.79,Discontinued
+661,PROD0661,Aster Skincare 661,Beauty,Skincare,HomeCraft,12122.45,22668.43,Active
+662,PROD0662,Vivid Sportswear 662,Sports,Sportswear,HomeCraft,17650.1,34204.89,Active
+663,PROD0663,Vivid Makeup 663,Beauty,Makeup,Zenith,4391.57,8722.09,Active
+664,PROD0664,Aster Fiction 664,Books,Fiction,ReadMore,15395.09,31162.07,Active
+665,PROD0665,BlueOrbit Mobile Phones 665,Electronics,Mobile Phones,DailyGlow,12045.48,20351.97,Discontinued
+666,PROD0666,DailyGlow Mobile Phones 666,Electronics,Mobile Phones,Zenith,2172.77,4733.67,Active
+667,PROD0667,PeakPro Mobile Phones 667,Electronics,Mobile Phones,NovaTech,12056.21,24173.06,Active
+668,PROD0668,Vivid Accessories 668,Electronics,Accessories,UrbanLeaf,9538.4,17099.21,Active
+669,PROD0669,ReadMore Fiction 669,Books,Fiction,DailyGlow,15452.44,22984.92,Active
+670,PROD0670,DailyGlow Education 670,Books,Education,Aster,15703.38,33713.51,Active
+671,PROD0671,NovaTech Technology 671,Books,Technology,ReadMore,4031.55,5820.71,Discontinued
+672,PROD0672,ReadMore Haircare 672,Beauty,Haircare,Aster,7082.02,8576.97,Discontinued
+673,PROD0673,Zenith Makeup 673,Beauty,Makeup,UrbanLeaf,10765.91,16275.67,Discontinued
+674,PROD0674,Aster Children 674,Books,Children,BlueOrbit,16617.09,35215.68,Active
+675,PROD0675,Zenith Cookware 675,Home & Kitchen,Cookware,Vivid,7199.24,12240.01,Active
+676,PROD0676,Aster Women Clothing 676,Fashion,Women Clothing,PeakPro,3711.78,5173.18,Active
+677,PROD0677,DailyGlow Education 677,Books,Education,UrbanLeaf,3710.92,7836.02,Discontinued
+678,PROD0678,Aster Fitness 678,Sports,Fitness,UrbanLeaf,8399.45,11466.62,Active
+679,PROD0679,DailyGlow Outdoor 679,Sports,Outdoor,HomeCraft,88.32,112.01,Active
+680,PROD0680,PeakPro Bags 680,Fashion,Bags,DailyGlow,8963.81,15705.56,Active
+681,PROD0681,Zenith Women Clothing 681,Fashion,Women Clothing,Vivid,8099.01,16894.3,Active
+682,PROD0682,BlueOrbit Kitchen Appliances 682,Home & Kitchen,Kitchen Appliances,PeakPro,961.38,2075.91,Active
+683,PROD0683,UrbanLeaf Bags 683,Fashion,Bags,DailyGlow,5348.78,6392.6,Active
+684,PROD0684,Vivid Cookware 684,Home & Kitchen,Cookware,UrbanLeaf,4318.21,5894.94,Discontinued
+685,PROD0685,ReadMore Skincare 685,Beauty,Skincare,Zenith,16704.1,35083.54,Active
+686,PROD0686,UrbanLeaf Men Clothing 686,Fashion,Men Clothing,ReadMore,331.12,436.93,Active
+687,PROD0687,DailyGlow Laptops 687,Electronics,Laptops,Aster,4758.88,10122.68,Active
+688,PROD0688,ReadMore Children 688,Books,Children,HomeCraft,14136.35,26450.78,Discontinued
+689,PROD0689,Zenith Watches 689,Fashion,Watches,Aster,4435.09,5635.82,Active
+690,PROD0690,ReadMore Skincare 690,Beauty,Skincare,NovaTech,6145.41,10760.9,Discontinued
+691,PROD0691,UrbanLeaf Children 691,Books,Children,ReadMore,7297.84,15496.68,Discontinued
+692,PROD0692,HomeCraft Fiction 692,Books,Fiction,DailyGlow,7295.66,15576.99,Active
+693,PROD0693,Aster Audio 693,Electronics,Audio,UrbanLeaf,13780.49,21289.79,Active
+694,PROD0694,Aster Women Clothing 694,Fashion,Women Clothing,UrbanLeaf,11354.81,16967.32,Discontinued
+695,PROD0695,ReadMore Technology 695,Books,Technology,UrbanLeaf,345.79,519.31,Active
+696,PROD0696,Aster Makeup 696,Beauty,Makeup,UrbanLeaf,13206.21,22437.08,Active
+697,PROD0697,BlueOrbit Kitchen Appliances 697,Home & Kitchen,Kitchen Appliances,NovaTech,7210.91,11750.62,Active
+698,PROD0698,Zenith Bags 698,Fashion,Bags,NovaTech,11251.99,19341.61,Active
+699,PROD0699,BlueOrbit Men Clothing 699,Fashion,Men Clothing,HomeCraft,15327.63,30475.99,Discontinued
+700,PROD0700,Aster Technology 700,Books,Technology,Vivid,9171.91,13358.53,Active
+701,PROD0701,ReadMore Fiction 701,Books,Fiction,Zenith,11679.09,16908.34,Discontinued
+702,PROD0702,HomeCraft Accessories 702,Electronics,Accessories,Zenith,1722.65,3651.73,Discontinued
+703,PROD0703,Aster Personal Care 703,Beauty,Personal Care,NovaTech,8638.62,14825.89,Discontinued
+704,PROD0704,UrbanLeaf Storage 704,Home & Kitchen,Storage,ReadMore,14062.04,30397.91,Discontinued
+705,PROD0705,BlueOrbit Equipment 705,Sports,Equipment,BlueOrbit,6969.78,9112.38,Discontinued
+706,PROD0706,Aster Equipment 706,Sports,Equipment,PeakPro,12956.23,16993.53,Active
+707,PROD0707,Zenith Skincare 707,Beauty,Skincare,NovaTech,14246.26,24343.26,Discontinued
+708,PROD0708,PeakPro Education 708,Books,Education,NovaTech,12307.51,24393.8,Active
+709,PROD0709,BlueOrbit Audio 709,Electronics,Audio,PeakPro,13619.76,21242.22,Discontinued
+710,PROD0710,Vivid Fitness 710,Sports,Fitness,Zenith,628.96,805.74,Active
+711,PROD0711,Aster Technology 711,Books,Technology,Zenith,15356.47,21986.45,Discontinued
+712,PROD0712,BlueOrbit Personal Care 712,Beauty,Personal Care,Vivid,3594.24,5465.66,Active
+713,PROD0713,Zenith Education 713,Books,Education,BlueOrbit,11440.37,14755.25,Active
+714,PROD0714,BlueOrbit Makeup 714,Beauty,Makeup,UrbanLeaf,15603.96,21132.38,Active
+715,PROD0715,PeakPro Makeup 715,Beauty,Makeup,Aster,4752.25,8880.49,Active
+716,PROD0716,DailyGlow Children 716,Books,Children,Aster,3267.94,7000.83,Active
+717,PROD0717,Zenith Makeup 717,Beauty,Makeup,BlueOrbit,15640.55,21636.89,Active
+718,PROD0718,UrbanLeaf Laptops 718,Electronics,Laptops,Zenith,15499.27,33115.1,Discontinued
+719,PROD0719,Zenith Decor 719,Home & Kitchen,Decor,Vivid,539.81,986.83,Discontinued
+720,PROD0720,ReadMore Sportswear 720,Sports,Sportswear,Vivid,360.13,535.32,Active
+721,PROD0721,UrbanLeaf Men Clothing 721,Fashion,Men Clothing,Zenith,3559.34,6440.75,Active
+722,PROD0722,HomeCraft Accessories 722,Electronics,Accessories,Zenith,10814.1,14307.66,Active
+723,PROD0723,PeakPro Outdoor 723,Sports,Outdoor,HomeCraft,4902.88,5832.34,Discontinued
+724,PROD0724,PeakPro Cookware 724,Home & Kitchen,Cookware,PeakPro,5908.41,9609.21,Active
+725,PROD0725,HomeCraft Laptops 725,Electronics,Laptops,DailyGlow,13142.47,20166.01,Discontinued
+726,PROD0726,PeakPro Fiction 726,Books,Fiction,NovaTech,4347.63,6945.61,Active
+727,PROD0727,UrbanLeaf Sportswear 727,Sports,Sportswear,Vivid,17152.93,22421.81,Active
+728,PROD0728,Zenith Audio 728,,Audio,UrbanLeaf,3257.66,5056.15,Discontinued
+729,PROD0729,ReadMore Fitness 729,Sports,Fitness,NovaTech,10922.89,22136.96,Active
+730,PROD0730,Zenith Furniture 730,Home & Kitchen,Furniture,PeakPro,4291.38,7252.3,Discontinued
+731,PROD0731,DailyGlow Women Clothing 731,Fashion,Women Clothing,DailyGlow,16838.32,29219.15,Active
+732,PROD0732,ReadMore Kitchen Appliances 732,Home & Kitchen,Kitchen Appliances,Zenith,9155.39,18145.16,Discontinued
+733,PROD0733,PeakPro Decor 733,Home & Kitchen,Decor,Zenith,15537.66,20123.29,Active
+734,PROD0734,BlueOrbit Technology 734,Books,Technology,DailyGlow,9780.98,14735.17,Active
+735,PROD0735,Vivid Kitchen Appliances 735,Home & Kitchen,Kitchen Appliances,BlueOrbit,5241.54,8790.76,Active
+736,PROD0736,NovaTech Accessories 736,Electronics,Accessories,NovaTech,17738.12,20871.83,Active
+737,PROD0737,HomeCraft Footwear 737,Fashion,Footwear,UrbanLeaf,6755.26,9396.92,Active
+738,PROD0738,UrbanLeaf Men Clothing 738,Fashion,Men Clothing,HomeCraft,14403.67,29699.06,Active
+739,PROD0739,DailyGlow Decor 739,Home & Kitchen,Decor,Zenith,8691.08,14756.38,Active
+740,PROD0740,Zenith Fiction 740,Books,Fiction,Zenith,5167.66,7485.77,Discontinued
+741,PROD0741,HomeCraft Personal Care 741,Beauty,Personal Care,DailyGlow,2661.78,5752.77,Discontinued
+742,PROD0742,DailyGlow Children 742,Books,Children,Aster,12970.95,18902.59,Active
+743,PROD0743,Aster Footwear 743,Fashion,Footwear,PeakPro,15239.66,33283.87,Active
+744,PROD0744,Aster Men Clothing 744,Fashion,Men Clothing,Zenith,9502.83,18964.36,Active
+745,PROD0745,HomeCraft Education 745,Books,Education,BlueOrbit,3492.39,4246.96,Active
+746,PROD0746,NovaTech Fiction 746,Books,Fiction,DailyGlow,11314.26,20425.31,Active
+747,PROD0747,Aster Home Appliances 747,Electronics,Home Appliances,HomeCraft,4465.89,6366.17,Discontinued
+748,PROD0748,DailyGlow Cookware 748,Home & Kitchen,Cookware,Zenith,9622.63,18814.95,Active
+749,PROD0749,PeakPro Children 749,Books,Children,ReadMore,3250.79,4355.08,Discontinued
+750,PROD0750,Vivid Decor 750,Home & Kitchen,Decor,ReadMore,13463.13,20616.72,Active
+751,PROD0751,PeakPro Makeup 751,Beauty,Makeup,Aster,15540.26,33244.42,Active
+752,PROD0752,HomeCraft Equipment 752,Sports,Equipment,UrbanLeaf,6932.84,12760.32,Discontinued
+753,PROD0753,UrbanLeaf Home Appliances 753,Electronics,Home Appliances,ReadMore,15653.02,29806.54,Active
+754,PROD0754,HomeCraft Accessories 754,,Accessories,BlueOrbit,12399.69,16841.72,Active
+755,PROD0755,BlueOrbit Audio 755,Electronics,Audio,BlueOrbit,3337.66,4382.18,Active
+756,PROD0756,DailyGlow Children 756,Books,Children,PeakPro,15877.53,34186.05,Active
+757,PROD0757,HomeCraft Technology 757,Books,Technology,Aster,4314.0,7455.42,Active
+758,PROD0758,BlueOrbit Technology 758,Books,Technology,Zenith,12668.27,17821.05,Active
+759,PROD0759,UrbanLeaf Kitchen Appliances 759,Home & Kitchen,Kitchen Appliances,ReadMore,16919.35,24196.65,Discontinued
+760,PROD0760,Vivid Children 760,Books,Children,HomeCraft,4002.08,7998.77,Active
+761,PROD0761,,Sports,Sportswear,BlueOrbit,4757.8,6739.86,Active
+762,PROD0762,BlueOrbit Bags 762,Fashion,Bags,ReadMore,10896.65,22232.88,Active
+763,PROD0763,NovaTech Watches 763,Fashion,Watches,PeakPro,3204.0,3919.7,Active
+764,PROD0764,UrbanLeaf Children 764,Books,Children,HomeCraft,13694.64,28843.6,Discontinued
+765,PROD0765,Zenith Technology 765,Books,Technology,HomeCraft,2557.89,5496.39,Active
+766,PROD0766,UrbanLeaf Men Clothing 766,Fashion,Men Clothing,Aster,14636.79,28401.03,Active
+767,PROD0767,NovaTech Skincare 767,Beauty,Skincare,Vivid,9899.79,13185.82,Discontinued
+768,PROD0768,BlueOrbit Equipment 768,Sports,Equipment,ReadMore,9373.74,15759.24,Active
+769,PROD0769,PeakPro Education 769,Books,Education,Zenith,12504.29,23860.02,Active
+770,PROD0770,NovaTech Women Clothing 770,Fashion,Women Clothing,NovaTech,11502.69,17990.93,Active
+771,PROD0771,DailyGlow Audio 771,Electronics,Audio,UrbanLeaf,17605.58,24614.39,Active
+772,PROD0772,Aster Accessories 772,Electronics,Accessories,HomeCraft,1270.04,2574.3,Active
+773,PROD0773,BlueOrbit Laptops 773,Electronics,Laptops,PeakPro,11600.98,15381.21,Active
+774,PROD0774,Zenith Audio 774,Electronics,Audio,HomeCraft,3643.2,5250.01,Active
+775,PROD0775,ReadMore Outdoor 775,Sports,Outdoor,UrbanLeaf,16416.85,28817.75,Active
+776,PROD0776,Aster Children 776,Books,Children,DailyGlow,1745.29,3779.92,Active
+777,PROD0777,Aster Education 777,Books,Education,UrbanLeaf,13193.06,16772.83,Discontinued
+778,PROD0778,UrbanLeaf Personal Care 778,Beauty,Personal Care,BlueOrbit,13567.66,17592.06,Active
+779,PROD0779,Aster Mobile Phones 779,Electronics,Mobile Phones,NovaTech,6935.87,8737.33,Active
+780,PROD0780,Zenith Fitness 780,Sports,Fitness,ReadMore,8081.12,15428.06,Active
+781,PROD0781,Vivid Watches 781,Fashion,Watches,BlueOrbit,13462.17,18507.71,Active
+782,PROD0782,Aster Personal Care 782,Beauty,Personal Care,ReadMore,6124.65,10491.26,Active
+783,PROD0783,Aster Fitness 783,Sports,Fitness,UrbanLeaf,2761.4,5451.7,Active
+784,PROD0784,Zenith Cookware 784,Home & Kitchen,Cookware,Aster,14233.88,26577.41,Active
+785,PROD0785,Aster Home Appliances 785,Electronics,Home Appliances,BlueOrbit,11995.43,26163.03,Active
+786,PROD0786,HomeCraft Makeup 786,Beauty,Makeup,PeakPro,386.7,778.97,Active
+787,PROD0787,NovaTech Children 787,Books,Children,HomeCraft,15126.46,18443.97,Active
+788,PROD0788,UrbanLeaf Watches 788,Fashion,Watches,HomeCraft,8978.32,10486.17,Discontinued
+789,PROD0789,PeakPro Laptops 789,Electronics,Laptops,Zenith,5016.28,8001.24,Active
+790,PROD0790,Aster Sportswear 790,Sports,Sportswear,HomeCraft,7021.65,13697.14,Active
+791,PROD0791,NovaTech Cookware 791,Home & Kitchen,Cookware,Aster,15994.79,31468.9,Discontinued
+792,PROD0792,ReadMore Accessories 792,Electronics,Accessories,HomeCraft,2286.18,4103.61,Discontinued
+793,PROD0793,ReadMore Cookware 793,Home & Kitchen,Cookware,UrbanLeaf,3061.02,5511.05,Discontinued
+794,PROD0794,Vivid Skincare 794,Beauty,Skincare,Zenith,7469.15,9608.96,Active
+795,PROD0795,NovaTech Decor 795,Home & Kitchen,Decor,HomeCraft,4758.23,9788.91,Active
+796,PROD0796,PeakPro Laptops 796,Electronics,Laptops,DailyGlow,1130.97,1320.64,Discontinued
+797,PROD0797,Vivid Equipment 797,Sports,Equipment,BlueOrbit,6684.7,13955.61,Active
+798,PROD0798,PeakPro Storage 798,Home & Kitchen,Storage,PeakPro,10655.0,20961.57,Active
+799,PROD0799,UrbanLeaf Makeup 799,Beauty,Makeup,Aster,17028.2,24075.24,Active
+800,PROD0800,NovaTech Personal Care 800,Beauty,Personal Care,UrbanLeaf,128.96,154.28,Active
+801,PROD0801,,Electronics,Laptops,Zenith,557.49,1174.65,Active
+802,PROD0802,UrbanLeaf Accessories 802,Electronics,Accessories,ReadMore,7223.6,14097.7,Active
+803,PROD0803,PeakPro Skincare 803,Beauty,Skincare,ReadMore,9835.16,16647.92,Active
+804,PROD0804,PeakPro Watches 804,Fashion,Watches,NovaTech,626.24,1193.48,Discontinued
+805,PROD0805,UrbanLeaf Laptops 805,Electronics,Laptops,HomeCraft,9189.87,14510.95,Active
+806,PROD0806,Vivid Makeup 806,Beauty,Makeup,PeakPro,6031.94,13072.51,Active
+807,PROD0807,UrbanLeaf Haircare 807,Beauty,Haircare,HomeCraft,3654.94,5740.62,Active
+808,PROD0808,Zenith Home Appliances 808,Electronics,Home Appliances,PeakPro,7876.92,11944.41,Discontinued
+809,PROD0809,HomeCraft Personal Care 809,Beauty,Personal Care,UrbanLeaf,10763.19,17985.11,Active
+810,PROD0810,HomeCraft Furniture 810,Home & Kitchen,Furniture,BlueOrbit,17995.68,35880.44,Discontinued
+811,PROD0811,DailyGlow Bags 811,Fashion,Bags,DailyGlow,16601.69,33705.54,Active
+812,PROD0812,Aster Audio 812,Electronics,Audio,ReadMore,10565.84,17970.87,Active
+813,PROD0813,DailyGlow Mobile Phones 813,Electronics,Mobile Phones,UrbanLeaf,17638.42,27747.59,Active
+814,PROD0814,UrbanLeaf Kitchen Appliances 814,Home & Kitchen,Kitchen Appliances,NovaTech,526.81,643.34,Discontinued
+815,PROD0815,Vivid Equipment 815,Sports,Equipment,NovaTech,12024.33,15397.63,Active
+816,PROD0816,Zenith Technology 816,Books,Technology,UrbanLeaf,10573.32,18197.44,Active
+817,PROD0817,UrbanLeaf Fitness 817,Sports,Fitness,PeakPro,5725.64,10598.7,Active
+818,PROD0818,BlueOrbit Audio 818,Electronics,Audio,Vivid,11021.21,18481.77,Discontinued
+819,PROD0819,HomeCraft Personal Care 819,Beauty,Personal Care,ReadMore,11528.76,21102.57,Discontinued
+820,PROD0820,Zenith Fiction 820,Books,Fiction,Vivid,14660.88,22743.9,Active
+821,PROD0821,ReadMore Personal Care 821,Beauty,Personal Care,Vivid,17201.7,22463.04,Active
+822,PROD0822,Aster Personal Care 822,Beauty,Personal Care,PeakPro,10312.64,14547.57,Discontinued
+823,PROD0823,BlueOrbit Women Clothing 823,Fashion,Women Clothing,BlueOrbit,13286.47,28770.43,Active
+824,PROD0824,NovaTech Fitness 824,Sports,Fitness,UrbanLeaf,17922.42,29005.13,Active
+825,PROD0825,Aster Bags 825,Fashion,Bags,NovaTech,15278.34,32902.55,Active
+826,PROD0826,Zenith Skincare 826,Beauty,Skincare,Aster,9319.04,18738.77,Active
+827,PROD0827,NovaTech Accessories 827,Electronics,Accessories,Vivid,1064.21,1400.79,Active
+828,PROD0828,BlueOrbit Fitness 828,Sports,Fitness,BlueOrbit,4294.98,8025.44,Discontinued
+829,PROD0829,NovaTech Men Clothing 829,Fashion,Men Clothing,Zenith,1576.33,2548.42,Active
+830,PROD0830,Zenith Fiction 830,Books,Fiction,DailyGlow,14690.51,30026.97,Active
+831,PROD0831,ReadMore Kitchen Appliances 831,Home & Kitchen,Kitchen Appliances,PeakPro,2557.27,4975.74,Active
+832,PROD0832,NovaTech Equipment 832,Sports,Equipment,Zenith,17507.54,27005.19,Active
+833,PROD0833,ReadMore Mobile Phones 833,Electronics,Mobile Phones,PeakPro,4730.25,5672.34,Discontinued
+834,PROD0834,HomeCraft Fiction 834,Books,Fiction,DailyGlow,14932.29,19991.67,Active
+835,PROD0835,UrbanLeaf Kitchen Appliances 835,Home & Kitchen,Kitchen Appliances,Aster,7305.87,14267.2,Discontinued
+836,PROD0836,DailyGlow Technology 836,Books,Technology,Zenith,14263.02,25386.7,Active
+837,PROD0837,ReadMore Personal Care 837,Beauty,Personal Care,NovaTech,10448.44,22976.13,Active
+838,PROD0838,Vivid Home Appliances 838,Electronics,Home Appliances,UrbanLeaf,6435.17,12220.72,Discontinued
+839,PROD0839,Zenith Audio 839,Electronics,Audio,HomeCraft,7734.52,12909.48,Active
+840,PROD0840,Zenith Haircare 840,Beauty,Haircare,Zenith,12161.53,24309.73,Active
+841,PROD0841,ReadMore Storage 841,Home & Kitchen,Storage,BlueOrbit,6424.44,12643.18,Discontinued
+842,PROD0842,DailyGlow Footwear 842,Fashion,Footwear,Vivid,11548.78,24009.98,Discontinued
+843,PROD0843,DailyGlow Makeup 843,Beauty,Makeup,NovaTech,12988.76,27696.38,Active
+844,PROD0844,Aster Haircare 844,Beauty,Haircare,Zenith,2798.27,4522.41,Active
+845,PROD0845,PeakPro Accessories 845,Electronics,Accessories,BlueOrbit,2630.73,5735.75,Active
+846,PROD0846,NovaTech Children 846,Books,Children,Zenith,5011.89,8640.74,Active
+847,PROD0847,HomeCraft Kitchen Appliances 847,Home & Kitchen,Kitchen Appliances,BlueOrbit,7250.34,13641.68,Active
+848,PROD0848,Aster Makeup 848,Beauty,Makeup,Zenith,17731.42,27748.75,Discontinued
+849,PROD0849,UrbanLeaf Fitness 849,Sports,Fitness,UrbanLeaf,7694.47,13883.91,Active
+850,PROD0850,HomeCraft Laptops 850,Electronics,Laptops,PeakPro,17976.9,22805.38,Active
+851,PROD0851,DailyGlow Bags 851,Fashion,Bags,NovaTech,2014.65,2768.15,Active
+852,PROD0852,Zenith Women Clothing 852,Fashion,Women Clothing,Zenith,864.73,1225.53,Active
+853,PROD0853,Aster Haircare 853,Beauty,Haircare,PeakPro,14053.28,26495.33,Active
+854,PROD0854,UrbanLeaf Storage 854,Home & Kitchen,Storage,DailyGlow,2672.03,3422.33,Active
+855,PROD0855,Vivid Fiction 855,Books,Fiction,NovaTech,15724.91,29592.16,Discontinued
+856,PROD0856,UrbanLeaf Skincare 856,Beauty,Skincare,Zenith,8503.23,16388.72,Active
+857,PROD0857,Zenith Technology 857,Books,Technology,NovaTech,10734.29,18805.36,Active
+858,PROD0858,Vivid Personal Care 858,Beauty,Personal Care,UrbanLeaf,15013.24,19558.25,Discontinued
+859,PROD0859,HomeCraft Storage 859,Home & Kitchen,Storage,PeakPro,9344.13,20510.74,Active
+860,PROD0860,BlueOrbit Personal Care 860,Beauty,Personal Care,Zenith,17053.55,29386.86,Active
+861,PROD0861,Vivid Children 861,Books,Children,Zenith,12560.91,21693.06,Discontinued
+862,PROD0862,PeakPro Sportswear 862,Sports,Sportswear,PeakPro,12421.31,25588.75,Active
+863,PROD0863,BlueOrbit Cookware 863,Home & Kitchen,Cookware,Aster,2062.78,3701.42,Active
+864,PROD0864,DailyGlow Children 864,Books,Children,NovaTech,17904.74,25222.7,Active
+865,PROD0865,NovaTech Mobile Phones 865,Electronics,Mobile Phones,HomeCraft,8582.7,13677.44,Discontinued
+866,PROD0866,Aster Bags 866,Fashion,Bags,UrbanLeaf,5713.83,9035.45,Active
+867,PROD0867,NovaTech Decor 867,Home & Kitchen,Decor,NovaTech,10822.93,16753.16,Active
+868,PROD0868,BlueOrbit Sportswear 868,Sports,Sportswear,Vivid,14541.32,21283.39,Active
+869,PROD0869,Vivid Audio 869,Electronics,Audio,Zenith,16575.51,36442.45,Discontinued
+870,PROD0870,DailyGlow Personal Care 870,Beauty,Personal Care,Vivid,7435.45,11102.75,Active
+871,PROD0871,ReadMore Audio 871,Electronics,Audio,ReadMore,5720.28,11774.84,Active
+872,PROD0872,Vivid Fitness 872,Sports,Fitness,PeakPro,10316.09,20339.64,Active
+873,PROD0873,Aster Watches 873,Fashion,Watches,HomeCraft,14510.34,17127.08,Active
+874,PROD0874,Aster Storage 874,Home & Kitchen,Storage,DailyGlow,15775.87,31117.01,Active
+875,PROD0875,PeakPro Technology 875,Books,Technology,BlueOrbit,1051.13,1646.4,Active
+876,PROD0876,DailyGlow Men Clothing 876,Fashion,Men Clothing,Aster,244.08,519.53,Active
+877,PROD0877,ReadMore Laptops 877,Electronics,Laptops,DailyGlow,2806.63,3761.15,Discontinued
+878,PROD0878,PeakPro Children 878,Books,Children,BlueOrbit,5646.24,7289.6,Active
+879,PROD0879,UrbanLeaf Skincare 879,Beauty,Skincare,UrbanLeaf,1937.52,2587.99,Active
+880,PROD0880,DailyGlow Sportswear 880,Sports,Sportswear,NovaTech,9638.69,16317.56,Active
+881,PROD0881,DailyGlow Fitness 881,,Fitness,ReadMore,2021.59,3574.68,Discontinued
+882,PROD0882,BlueOrbit Outdoor 882,Sports,Outdoor,BlueOrbit,3590.24,4427.08,Active
+883,PROD0883,Aster Skincare 883,Beauty,Skincare,DailyGlow,16763.26,24086.41,Active
+884,PROD0884,Aster Bags 884,Fashion,Bags,NovaTech,1444.42,2768.91,Active
+885,PROD0885,ReadMore Sportswear 885,Sports,Sportswear,PeakPro,4180.23,8141.87,Active
+886,PROD0886,Zenith Haircare 886,Beauty,Haircare,NovaTech,12560.1,24064.79,Discontinued
+887,PROD0887,PeakPro Sportswear 887,Sports,Sportswear,Vivid,17528.76,31855.65,Active
+888,PROD0888,HomeCraft Furniture 888,Home & Kitchen,Furniture,Zenith,2291.43,3976.47,Active
+889,PROD0889,Vivid Decor 889,Home & Kitchen,Decor,NovaTech,14360.73,31291.25,Active
+890,PROD0890,Vivid Children 890,Books,Children,ReadMore,4640.01,8516.56,Active
+891,PROD0891,UrbanLeaf Education 891,Books,Education,UrbanLeaf,15668.08,31928.19,Active
+892,PROD0892,Vivid Women Clothing 892,Fashion,Women Clothing,Zenith,16829.01,36753.91,Discontinued
+893,PROD0893,DailyGlow Fiction 893,Books,Fiction,HomeCraft,8157.44,17099.86,Active
+894,PROD0894,Aster Technology 894,Books,Technology,ReadMore,11639.56,21678.03,Active
+895,PROD0895,DailyGlow Laptops 895,Electronics,Laptops,Aster,15627.57,27080.13,Active
+896,PROD0896,,Beauty,Haircare,UrbanLeaf,12878.76,23668.68,Discontinued
+897,PROD0897,HomeCraft Men Clothing 897,Fashion,Men Clothing,NovaTech,4648.34,8834.15,Discontinued
+898,PROD0898,Aster Outdoor 898,Sports,Outdoor,Vivid,5903.99,10170.12,Active
+899,PROD0899,UrbanLeaf Furniture 899,Home & Kitchen,Furniture,Zenith,15869.25,18446.51,Active
+900,PROD0900,Zenith Children 900,Books,Children,UrbanLeaf,7974.51,13400.48,Discontinued
+901,PROD0901,PeakPro Furniture 901,Home & Kitchen,Furniture,Vivid,5077.07,7194.78,Active
+902,PROD0902,Zenith Skincare 902,Beauty,Skincare,PeakPro,14879.27,20396.2,Active
+903,PROD0903,UrbanLeaf Makeup 903,Beauty,Makeup,NovaTech,8150.03,16084.02,Active
+904,PROD0904,Zenith Watches 904,Fashion,Watches,Zenith,2290.12,3924.03,Active
+905,PROD0905,DailyGlow Equipment 905,Sports,Equipment,BlueOrbit,14485.98,25296.77,Active
+906,PROD0906,ReadMore Fiction 906,Books,Fiction,BlueOrbit,5564.86,12156.7,Active
+907,PROD0907,Aster Skincare 907,Beauty,Skincare,Vivid,4994.4,8100.34,Discontinued
+908,PROD0908,BlueOrbit Men Clothing 908,Fashion,Men Clothing,Zenith,14599.21,30000.5,Discontinued
+909,PROD0909,HomeCraft Technology 909,Books,Technology,Zenith,3216.53,4145.5,Active
+910,PROD0910,BlueOrbit Equipment 910,Sports,Equipment,UrbanLeaf,2996.19,4186.39,Active
+911,PROD0911,Aster Home Appliances 911,Electronics,Home Appliances,BlueOrbit,9039.45,14115.03,Active
+912,PROD0912,BlueOrbit Watches 912,Fashion,Watches,Zenith,15615.46,33110.42,Active
+913,PROD0913,NovaTech Women Clothing 913,Fashion,Women Clothing,Aster,2250.59,4516.99,Active
+914,PROD0914,DailyGlow Men Clothing 914,Fashion,Men Clothing,ReadMore,371.69,697.38,Discontinued
+915,PROD0915,BlueOrbit Skincare 915,Beauty,Skincare,Zenith,891.95,1053.65,Discontinued
+916,PROD0916,Vivid Children 916,Books,Children,HomeCraft,2260.91,3900.36,Active
+917,PROD0917,HomeCraft Skincare 917,Beauty,Skincare,Zenith,5254.65,11103.77,Active
+918,PROD0918,Zenith Furniture 918,Home & Kitchen,Furniture,NovaTech,11569.47,14338.1,Discontinued
+919,PROD0919,Zenith Storage 919,Home & Kitchen,Storage,Aster,14112.05,27585.62,Active
+920,PROD0920,PeakPro Decor 920,Home & Kitchen,Decor,UrbanLeaf,7403.33,16150.84,Active
+921,PROD0921,ReadMore Laptops 921,Electronics,Laptops,DailyGlow,13221.37,29011.84,Active
+922,PROD0922,PeakPro Audio 922,Electronics,Audio,BlueOrbit,14727.27,21249.91,Discontinued
+923,PROD0923,NovaTech Skincare 923,Beauty,Skincare,DailyGlow,6018.82,12628.0,Discontinued
+924,PROD0924,NovaTech Children 924,Books,Children,DailyGlow,7643.71,9528.87,Active
+925,PROD0925,HomeCraft Cookware 925,Home & Kitchen,Cookware,Vivid,12784.54,24153.62,Active
+926,PROD0926,BlueOrbit Haircare 926,Beauty,Haircare,Vivid,1882.24,3378.29,Discontinued
+927,PROD0927,Zenith Home Appliances 927,Electronics,Home Appliances,HomeCraft,11103.95,17051.76,Discontinued
+928,PROD0928,Zenith Makeup 928,Beauty,Makeup,BlueOrbit,5352.08,6946.29,Discontinued
+929,PROD0929,Zenith Bags 929,Fashion,Bags,HomeCraft,10956.24,21629.34,Discontinued
+930,PROD0930,ReadMore Fitness 930,Sports,Fitness,BlueOrbit,8546.81,18758.17,Active
+931,PROD0931,Aster Cookware 931,Home & Kitchen,Cookware,PeakPro,6728.24,11915.24,Discontinued
+932,PROD0932,BlueOrbit Home Appliances 932,Electronics,Home Appliances,HomeCraft,8224.11,12713.71,Active
+933,PROD0933,PeakPro Mobile Phones 933,Electronics,Mobile Phones,ReadMore,2458.0,5100.94,Active
+934,PROD0934,NovaTech Skincare 934,Beauty,Skincare,BlueOrbit,5504.84,6785.22,Active
+935,PROD0935,Zenith Men Clothing 935,Fashion,Men Clothing,PeakPro,14128.65,21606.48,Active
+936,PROD0936,Aster Personal Care 936,Beauty,Personal Care,ReadMore,8267.97,15637.79,Active
+937,PROD0937,Zenith Makeup 937,Beauty,Makeup,Aster,14130.33,17682.7,Active
+938,PROD0938,Aster Home Appliances 938,Electronics,Home Appliances,DailyGlow,12852.84,20216.92,Active
+939,PROD0939,PeakPro Women Clothing 939,Fashion,Women Clothing,Zenith,2605.17,5575.52,Active
+940,PROD0940,Vivid Skincare 940,Beauty,Skincare,PeakPro,14616.04,30338.86,Active
+941,PROD0941,Vivid Men Clothing 941,Fashion,Men Clothing,PeakPro,14833.67,22457.32,Discontinued
+942,PROD0942,NovaTech Audio 942,Electronics,Audio,BlueOrbit,7877.31,13242.45,Active
+943,PROD0943,BlueOrbit Footwear 943,Fashion,Footwear,NovaTech,8985.25,10333.61,Active
+944,PROD0944,PeakPro Accessories 944,Electronics,Accessories,DailyGlow,4014.47,7584.67,Active
+945,PROD0945,Vivid Accessories 945,Electronics,Accessories,ReadMore,3156.45,6371.75,Active
+946,PROD0946,Vivid Outdoor 946,Sports,Outdoor,NovaTech,16558.2,29665.3,Active
+947,PROD0947,Zenith Accessories 947,Electronics,Accessories,Aster,9401.46,20143.44,Active
+948,PROD0948,Aster Technology 948,Books,Technology,DailyGlow,12930.02,18132.92,Active
+949,PROD0949,PeakPro Haircare 949,Beauty,Haircare,Zenith,191.95,234.03,Active
+950,PROD0950,BlueOrbit Mobile Phones 950,Electronics,Mobile Phones,Aster,10372.55,22544.33,Discontinued
+951,PROD0951,NovaTech Mobile Phones 951,Electronics,Mobile Phones,PeakPro,5724.5,9152.18,Active
+952,PROD0952,NovaTech Skincare 952,Beauty,Skincare,NovaTech,14789.01,19121.78,Discontinued
+953,PROD0953,NovaTech Accessories 953,Electronics,Accessories,ReadMore,10718.18,19984.15,Active
+954,PROD0954,Vivid Fiction 954,Books,Fiction,Zenith,15800.44,27693.47,Active
+955,PROD0955,BlueOrbit Technology 955,Books,Technology,Zenith,4147.9,7582.99,Discontinued
+956,PROD0956,Aster Makeup 956,Beauty,Makeup,BlueOrbit,15584.46,24666.01,Active
+957,PROD0957,UrbanLeaf Storage 957,Home & Kitchen,Storage,BlueOrbit,13806.56,21870.84,Active
+958,PROD0958,UrbanLeaf Makeup 958,Beauty,Makeup,HomeCraft,14501.54,29024.59,Active
+959,PROD0959,Zenith Audio 959,Electronics,Audio,BlueOrbit,6034.64,7913.92,Discontinued
+960,PROD0960,HomeCraft Women Clothing 960,Fashion,Women Clothing,PeakPro,1311.48,2737.09,Discontinued
+961,PROD0961,PeakPro Kitchen Appliances 961,Home & Kitchen,Kitchen Appliances,Aster,13769.82,27746.86,Discontinued
+962,PROD0962,Zenith Fitness 962,Sports,Fitness,DailyGlow,7348.92,10557.89,Active
+963,PROD0963,HomeCraft Children 963,Books,Children,Vivid,8104.66,14326.61,Active
+964,PROD0964,PeakPro Outdoor 964,Sports,Outdoor,HomeCraft,9885.15,21411.79,Discontinued
+965,PROD0965,NovaTech Technology 965,Books,Technology,PeakPro,7353.59,9521.39,Active
+966,PROD0966,NovaTech Accessories 966,Electronics,Accessories,DailyGlow,14708.17,31230.78,Active
+967,PROD0967,DailyGlow Haircare 967,Beauty,Haircare,Aster,6395.71,9801.0,Active
+968,PROD0968,NovaTech Outdoor 968,Sports,Outdoor,Zenith,13147.02,15253.43,Active
+969,PROD0969,Vivid Cookware 969,Home & Kitchen,Cookware,NovaTech,841.69,1523.79,Active
+970,PROD0970,ReadMore Men Clothing 970,Fashion,Men Clothing,Zenith,17122.67,37612.01,Discontinued
+971,PROD0971,PeakPro Home Appliances 971,Electronics,Home Appliances,Vivid,17754.14,20773.26,Discontinued
+972,PROD0972,Aster Children 972,Books,Children,NovaTech,1047.38,1977.28,Discontinued
+973,PROD0973,Vivid Technology 973,Books,Technology,UrbanLeaf,16555.24,24516.38,Active
+974,PROD0974,PeakPro Mobile Phones 974,Electronics,Mobile Phones,BlueOrbit,12030.16,16136.69,Active
+975,PROD0975,NovaTech Mobile Phones 975,Electronics,Mobile Phones,UrbanLeaf,2909.72,4622.28,Active
+976,PROD0976,Aster Audio 976,Electronics,Audio,PeakPro,3925.61,7480.05,Active
+977,PROD0977,ReadMore Haircare 977,Beauty,Haircare,UrbanLeaf,653.27,945.05,Discontinued
+978,PROD0978,Zenith Education 978,Books,Education,NovaTech,15213.88,24903.3,Active
+979,PROD0979,UrbanLeaf Technology 979,Books,Technology,NovaTech,11618.93,24505.81,Active
+980,PROD0980,Vivid Haircare 980,Beauty,Haircare,NovaTech,17236.48,31079.83,Active
+981,PROD0981,NovaTech Fiction 981,Books,Fiction,HomeCraft,133.84,202.85,Discontinued
+982,PROD0982,,Electronics,Home Appliances,UrbanLeaf,11039.42,23965.69,Active
+983,PROD0983,HomeCraft Sportswear 983,Sports,Sportswear,PeakPro,11313.35,23818.56,Active
+984,PROD0984,PeakPro Sportswear 984,Sports,Sportswear,BlueOrbit,6282.26,12172.16,Active
+985,PROD0985,NovaTech Men Clothing 985,Fashion,Men Clothing,DailyGlow,6555.32,8024.99,Discontinued
+986,PROD0986,DailyGlow Fitness 986,Sports,Fitness,Zenith,11622.73,18220.64,Active
+987,PROD0987,Vivid Home Appliances 987,Electronics,Home Appliances,NovaTech,7012.48,11298.47,Active
+988,PROD0988,HomeCraft Haircare 988,Beauty,Haircare,HomeCraft,12523.44,16049.69,Active
+989,PROD0989,HomeCraft Kitchen Appliances 989,Home & Kitchen,Kitchen Appliances,NovaTech,12604.1,27551.02,Active
+990,PROD0990,Aster Personal Care 990,Beauty,Personal Care,PeakPro,8295.89,16149.62,Active
+991,PROD0991,NovaTech Laptops 991,Electronics,Laptops,UrbanLeaf,2959.39,4484.47,Discontinued
+992,PROD0992,DailyGlow Bags 992,Fashion,Bags,Aster,5690.82,7321.29,Active
+993,PROD0993,NovaTech Accessories 993,Electronics,Accessories,Aster,9707.32,13036.53,Active
+994,PROD0994,UrbanLeaf Women Clothing 994,Fashion,Women Clothing,NovaTech,5594.26,11461.59,Active
+995,PROD0995,NovaTech Fitness 995,Sports,Fitness,PeakPro,11605.27,24219.78,Active
+996,PROD0996,Vivid Home Appliances 996,Electronics,Home Appliances,HomeCraft,10039.68,15909.93,Active
+997,PROD0997,HomeCraft Men Clothing 997,Fashion,Men Clothing,Aster,1663.88,2599.33,Active
+998,PROD0998,ReadMore Decor 998,Home & Kitchen,Decor,PeakPro,17241.76,36547.46,Discontinued
+999,PROD0999,BlueOrbit Kitchen Appliances 999,Home & Kitchen,Kitchen Appliances,BlueOrbit,15503.81,19257.49,Discontinued
+1000,PROD1000,HomeCraft Furniture 1000,Home & Kitchen,Furniture,DailyGlow,7162.72,9974.03,Active
+796,PROD0796,PeakPro Laptops 796,Electronics,Laptops,DailyGlow,1130.97,1320.64,Discontinued
+974,PROD0974,PeakPro Mobile Phones 974,Electronics,Mobile Phones,BlueOrbit,12030.16,16136.69,Active
+795,PROD0795,NovaTech Decor 795,Home & Kitchen,Decor,HomeCraft,4758.23,9788.91,Active
+695,PROD0695,ReadMore Technology 695,Books,Technology,UrbanLeaf,345.79,519.31,Active

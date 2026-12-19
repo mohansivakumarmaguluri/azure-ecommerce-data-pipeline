@@ -1,0 +1,7 @@
+order_status_key,order_status,status_group
+1,Delivered,Completed
+2,Cancelled,Cancelled
+3,,Returned
+4,delivred,In Progress
+5,Processing,In Progress
+3,,Returned
