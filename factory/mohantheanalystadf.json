@@ -1,0 +1,16 @@
+{
+	"name": "mohantheanalystadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0a7c1a85-e73a-4193-b452-214937a673fa",
+		"tenantId": "9d876020-4756-4ee8-a9a7-a75edc05dfb4"
+	}
+}
